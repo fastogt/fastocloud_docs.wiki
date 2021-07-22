@@ -1,7 +1,7 @@
 # FastoCloud what is it?
 * FastoCloud it is a group of media solutions.
 
-# Where used FastoCloud?
+# Where using FastoCloud?
 * We have started FastoCloud in 2018 year. Now we have about **30 whitelabels** around the world where our service is using. We have partners as well.
 ### Field where we working:
 1. IPTV
