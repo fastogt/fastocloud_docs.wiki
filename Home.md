@@ -25,6 +25,3 @@
 * [Instagram](https://www.instagram.com/fastogt)
 * [Linkedin](https://www.linkedin.com/company/fastogt)
 * [Youtube](https://www.youtube.com/c/FastoGTTeam)
-
-
-
