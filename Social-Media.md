@@ -6,3 +6,4 @@
 * [Blurred background](https://fastogt.com/static/projects/obs_blur_background.mp4) RTMP stream with blurred background
 * [Green background](https://fastogt.com/static/projects/green_background.mp4) Green background RTMP stream
 * [WebRTC background](https://fastogt.com/static/projects/webrtc_back.mp4) WebRTC background after postprocessing
+* [WebRTC background 2](https://fastogt.com/static/projects/background_2notes.mp4) WebRTC background 2 notebooks
