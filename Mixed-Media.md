@@ -1,4 +1,6 @@
-#FastoCloud in Mixed Media
+# FastoCloud in Mixed Media
+# Images:
+* ![Player 360](https://raw.githubusercontent.com/fastogt/fastocloud_docs/main/images/player_360.jpg)
 
 # Videos:
 * [Switching between streams WebRTC](https://fastogt.com/static/projects/switcher_raw.mp4) Switching between streams WebRTC input, output is HLS
