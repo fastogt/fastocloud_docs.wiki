@@ -11,7 +11,7 @@
 5. **Mixed Media solutions** (API, Bindings, Players360, Realtime stream switching, etc)
 
 # FastoCloud is Opensource?
-* We have part of code in public repositories [GitHub](https://github.com/fastogt) [GitLab](https://gitlab.com/fastogt) other code placed in private repositories (access can be granted according contracts)
+* We have part of code in public repositories [GitHub](https://github.com/fastogt) [GitLab](https://gitlab.com/fastogt) other code placed in our private repositories (access can be granted according contracts)
 
 # Where I can find prices?
 * [Prices](https://fastocloud.com/#/pricing)
