@@ -16,3 +16,14 @@
 # Where I can find prices?
 * [Prices](https://fastocloud.com/#/pricing)
 
+# Do you have social accounts?
+* [Discord](https://discord.gg/cnUXsws)
+* [Facebook](https://www.facebook.com/FastoGT)
+* [GitHub](https://github.com/fastogt)
+* [GitLab](https://gitlab.com/fastogt)
+* [Instagram](https://www.instagram.com/fastogt)
+* [Linkedin](https://www.linkedin.com/company/fastogt)
+* [Youtube](https://www.youtube.com/c/FastoGTTeam)
+
+
+
