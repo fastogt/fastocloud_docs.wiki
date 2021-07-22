@@ -6,9 +6,9 @@
 ### Fields where we working:
 1. [IPTV](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Transcode/Restream/Players/Load Balancers/EPG/Ad insertion)
 2. [CCTV](https://github.com/fastogt/fastocloud_docs/wiki/CCTV) (NVR/Players/Detection modules)
-3. [Social Media](https://github.com/fastogt/fastocloud_docs/wiki/Social Media) (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT, Players)
-4. [Computer Vision](https://github.com/fastogt/fastocloud_docs/wiki/Computer Vision) (Analytics, Alerts, Players)
-5. [Mixed Media Solutions](https://github.com/fastogt/fastocloud_docs/wiki/Mixed Media Solutions) (API, Bindings, Players360, Realtime stream switching, etc)
+3. [Social Media](https://github.com/fastogt/fastocloud_docs/wiki/Social-Media) (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT, Players)
+4. [Computer Vision](https://github.com/fastogt/fastocloud_docs/wiki/Computer-Vision) (Analytics, Alerts, Players)
+5. [Mixed Media](https://github.com/fastogt/fastocloud_docs/wiki/Mixed-Media) (API, Bindings, Players360, Realtime stream switching, etc)
 
 # FastoCloud is Opensource?
 * We have part of code in public repositories [GitHub](https://github.com/fastogt) [GitLab](https://gitlab.com/fastogt) other code placed in our private repositories (access can be granted according contracts)
