@@ -4,11 +4,11 @@
 # Where using FastoCloud?
 * We have started FastoCloud in 2018 year. Now we have about **30 whitelabels** around the world where our service is using. We have partners as well.
 ### Field where we working:
-1. IPTV
-2. CCTV
-3. Social Media
-4. Computer Vision
-5. Mixed Video solutions
+1. IPTV (Transcode/Restream/Players/Load Balancers/EPG)
+2. CCTV (NVR/Players/Detection modules)
+3. Social Media (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT)
+4. Computer Vision (Analytics, Alerts)
+5. Mixed Video solutions (API)
 
 # FastoCloud is Opensource?
 * We have part of code in public repositories [GitHub](https://github.com/fastogt) [GitLab](https://gitlab.com/fastogt) other code placed in private repositories (access can be granted according contracts)
