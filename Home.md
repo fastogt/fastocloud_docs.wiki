@@ -4,7 +4,7 @@
 # Where using FastoCloud?
 * We have started FastoCloud in 2018 year. Now we have about **30 whitelabels** around the world where our service is using.
 ### Fields where we working:
-1. **IPTV** (Transcode/Restream/Players/Load Balancers/EPG/Ad insertion)
+1. [**IPTV**](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Transcode/Restream/Players/Load Balancers/EPG/Ad insertion)
 2. **CCTV** (NVR/Players/Detection modules)
 3. **Social Media** (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT, Players)
 4. **Computer Vision** (Analytics, Alerts, Players)
