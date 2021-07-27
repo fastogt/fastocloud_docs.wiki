@@ -2,7 +2,7 @@
 * FastoCloud it is a group of media solutions. In our team we have 10+ developers, office in Belarus Minsk. Owner is [FastoGT](https://fastogt.com)
 
 # Where using FastoCloud?
-* We have started FastoCloud in 2018 year. Now we have about **30 whitelabels** around the world where our service is using.
+* We have started FastoCloud in 2018 year. Now we have about **30 whitelabels** around the world where our services is using.
 ### Fields where we working:
 1. [IPTV](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Transcode/Restream/Players/Load Balancers/EPG/Ad insertion)
 2. [CCTV](https://github.com/fastogt/fastocloud_docs/wiki/CCTV) (NVR/Players/Detection modules)
