@@ -24,7 +24,7 @@
 
 **FastoCloud PRO**: have all from community version + WebRTC streams, Scan folder, Probe stream, Amazon, CV plugins, Official support
 
-**FastoCloud ML**: have all from PRO version + Computer vision streams, CV Notifications, Tracking, Stream analyzing, Virtual Background, Official support
+**FastoCloud ML**: have all from PRO version + Computer vision streams, CV Notifications, Tracking, Dump images, Stream analyzing, Virtual Background, Official support
 
 
 # Where I can find prices?
