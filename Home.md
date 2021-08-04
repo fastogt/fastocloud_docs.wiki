@@ -13,6 +13,18 @@
 # FastoCloud is Opensource?
 * We have part of code in public repositories [GitHub](https://github.com/fastogt) [GitLab](https://gitlab.com/fastogt) other code placed in our private repositories (access can be granted according contracts)
 
+# What the FastoCloud Media versions do you have?
+* Currently we have 3 versions of FastoCloud Media Engine
+1. **FastoCloud Community** version ([Opensource](https://gitlab.com/fastogt/fastocloud)) license cost 15$ per month
+2. **FastoCloud PRO** version ([Binaries](https://fastocloud.com/#/downloads)) license cost 25$ per month
+3. **FastoCloud ML** (Machine Learning) version ([Binaries](https://fastocloud.com/#/downloads)) license cost 100$ per month
+
+Differences:
+**FastoCloud Community** have all needed functions for restreaming/transcoding, CODs, VODs, timeshifts, Community support
+**FastoCloud PRO** All what have in community version + WebRTC streams, Scan folder, Probe stream, Amazon, Tensorflow plugins, Official support
+**FastoCloud ML** All what have in PRO version + Computer vision streams, CV Notifications, Tracking, Stream analyzing, Virtual Background, Official support
+
+
 # Where I can find prices?
 * [Prices](https://fastocloud.com/#/pricing)
 
