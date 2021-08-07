@@ -9,4 +9,4 @@
 * [WebRTC background 2](https://fastogt.com/static/projects/background_2notes.mp4) WebRTC background 2 notebooks
 
 # Comparison:
-* **Agora** price per minute without any video/audio effects, we provide self-hosted services it is very hard to comapre with Agora by price because we have 2 different business model. Also for our clients we can provide video/audio effects, we can convert WebRTC to any output protocol.
+* **Agora** price per minute without any video/audio effects, we provide self-hosted services it is very hard to comapre with Agora by price because we have 2 different business models. Also for our clients we can provide video/audio effects, we can convert WebRTC to any output protocol.
