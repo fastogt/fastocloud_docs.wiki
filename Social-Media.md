@@ -11,3 +11,4 @@
 # Comparison:
 * **Agora** price per minute without any video/audio effects, we provide self-hosted services it is very hard to compare with Agora by price because we have 2 different business models. Also for our clients we can provide video/audio effects, we can convert WebRTC to any output protocol.
 * **Skype**, **Zoom** Fastocloud PRO version with API more seems like Zoom, also session based P2P calls, for Skype need only players and signaling server
+* **Youtube, Twitch** rtmp based + VODs platform, big video hosting, we can prepare white-label + Players
