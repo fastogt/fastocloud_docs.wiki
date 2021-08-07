@@ -1,4 +1,11 @@
 # FastoCloud in IPTV
 
 # Videos:
-* [Player on Android tablet](https://fastogt.com/static/projects/android_tab.mp4) Standart IPTV layout for Android tablets
+* [Player on Android tablet](https://fastogt.com/static/projects/android_tab.mp4) Standard IPTV layout for Android tablets
+
+# Comparison:
+* Xtream (It is only panel and players without your company name or logo for pirates it is best of solution), we provide full white-label with players for Android, iPhone, Apple TV, Roku, LG/Samsung all this players will have unique layout with company logo and brand name, also we provide media services for Restream/Transcode/Timeshifts/Catchups etc, all services self-hosted. 
+
+# Links:
+* [Our players](https://fastogt.com/static/projects/players.pdf)
+* [Android layouts from box](https://fastogt.com/static/projects/android_layouts.pdf)
