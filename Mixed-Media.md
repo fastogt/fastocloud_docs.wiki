@@ -1,6 +1,8 @@
 # FastoCloud in Mixed Media
+
 ## API:
 * https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
+
 ## Images:
 * ![Player 360](https://raw.githubusercontent.com/fastogt/fastocloud_docs/main/images/player_360.jpg)
 
