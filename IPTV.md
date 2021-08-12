@@ -4,6 +4,7 @@
 Internet Protocol television is the delivery of television content over Internet Protocol.
 
 ![](https://raw.githubusercontent.com/fastogt/fastocloud_docs/main/images/IPTV1.png)
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/IPTV.jpg)
 
 # Videos:
 * [Player on Android tablet](https://fastogt.com/static/projects/android_tab.mp4) Standard IPTV layout for Android tablets
