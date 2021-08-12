@@ -1,5 +1,7 @@
 # FastoCloud in Mixed Media
 
+### Allows you watch football match or something else in different foreshortening
+
 ## API:
 * https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
 
