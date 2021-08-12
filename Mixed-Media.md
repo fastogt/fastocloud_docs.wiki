@@ -3,10 +3,10 @@
 ### Allows you watch football match or something else in different foreshortening
 
 ## API:
-* https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
+https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
 
 ## Images:
-* ![Player 360](https://raw.githubusercontent.com/fastogt/fastocloud_docs/main/images/player_360.jpg)
+![Player 360](https://raw.githubusercontent.com/fastogt/fastocloud_docs/main/images/player_360.jpg)
 
 ## Videos:
 * [Switching between streams WebRTC](https://fastogt.com/static/projects/switcher_raw.mp4) Switching between streams WebRTC input, output is HLS
