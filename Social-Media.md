@@ -1,6 +1,7 @@
 # FastoCloud in Social Media/Conferences
 
-### Program for organizing video conferencing, it allows you to connect several users at the same time
+### Description:
+Program for organizing video conferencing, it allows you to connect several users at the same time
 
 ## Images:
 ![Zoom](https://raw.githubusercontent.com/fastogt/fastocloud_docs/main/images/zoom.jpg)
