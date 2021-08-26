@@ -20,11 +20,11 @@
 3. **FastoCloud ML** (Machine Learning) version ([Binaries](https://fastocloud.com/#/downloads)) license cost 100$ per month/per server
 
 ### Differences:
-**FastoCloud Community**: have all needed functions for restreaming/transcoding, CODs, VODs, timeshifts, overlays, video/audio effects, Community support
+**FastoCloud Community**: have all needed functions for restreaming/transcoding, CODs, VODs, timeshifts, overlays, video/audio effects, **Community support**
 
-**FastoCloud PRO**: have all from community version + WebRTC/RTP streams, Scan folder, Probe stream, Amazon, CV plugins, AD insertion, Changer, Text overlay, Video template record, Audio resample, Multi Audio tracks,  Official support
+**FastoCloud PRO**: have all from community version + WebRTC/RTP streams, Scan folder, Probe stream, Amazon, CV plugins, AD insertion, Changer, Text overlay, Video template record, Audio resample, Multi Audio tracks,  **Official support**
 
-**FastoCloud ML**: have all from PRO version + Computer vision streams, CV Notifications, Tracking, Dump images, Stream analyzing, Virtual Background, Official support
+**FastoCloud ML**: have all from PRO version + Computer vision streams, CV Notifications, Tracking, Dump images, Stream analyzing, Virtual Background, **Official support**
 
 
 # Where I can find prices?
