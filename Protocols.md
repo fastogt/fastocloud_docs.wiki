@@ -1,8 +1,8 @@
 # Most used protocols in FastoCloud
-## HLS
-## HTTP (MPEGTS)
-## SRT
-## WebRTC
-## RTMP
-## UDP
-## RTSP/RTP
+## HLS - Delay at least size of chunk
+## HTTP (MPEGTS) - 2-5 seconds
+## SRT - Real time
+## WebRTC - Real time
+## RTMP - 2-5 seconds
+## UDP - Real time
+## RTSP/RTP - Real time
