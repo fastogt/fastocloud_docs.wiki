@@ -3,6 +3,6 @@
 ## HTTP (MPEGTS) - 2-5 seconds
 ## SRT - Real time
 ## WebRTC - Real time
-## RTMP - 2-5 seconds
+## RTMP/TCP - 2-5 seconds
 ## UDP - Real time
 ## RTSP/RTP - Real time
