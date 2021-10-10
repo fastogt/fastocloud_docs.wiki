@@ -18,6 +18,7 @@
 1. **FastoCloud Community** version ([Binaries](https://fastocloud.com/#/downloads)) license cost 10$ per month/per server
 2. **FastoCloud PRO** version ([Binaries](https://fastocloud.com/#/downloads)) license cost 25$ per month/per server
 3. **FastoCloud ML** (Machine Learning) version ([Binaries](https://fastocloud.com/#/downloads)) license cost 100$ per month/per server
+### Note: All other versions/forks which you can find in the internet we not supported and not recommend to use.
 
 ### Differences:
 **FastoCloud Community**: have all needed functions for restreaming/transcoding, CODs, VODs, timeshifts, overlays, video/audio effects, **Official support**
