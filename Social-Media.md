@@ -2,7 +2,7 @@
 
 ### Description:
 Program for organizing video conferencing, it allows you to connect several users at the same time
-![Zoom](https://raw.githubusercontent.com/fastogt/fastocloud_docs/main/images/zoom.jpg)
+![Zoom](https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/zoom.jpg)
 
 # Videos:
 * [WebRTC vs SRT](https://fastogt.com/static/projects/webrtc_srt.mp4) WebRTC(HTML page) and SRT stream compare latency
