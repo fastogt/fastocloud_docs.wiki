@@ -6,8 +6,8 @@
 https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
 
 ## Images:
-![Player 360](https://raw.githubusercontent.com/fastogt/fastocloud_docs/main/images/player_360.jpg)
-![](https://github.com/fastogt/fastocloud_docs/blob/main/images/Pasted%20File%20at%20May%2024%2C%202021%208_46%20PM.png)
+![Player 360](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/player_360.jpg)
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/switcher.jpg)
 
 ## Videos:
 * [Switching between streams WebRTC](https://fastogt.com/static/projects/switcher_raw.mp4) Switching between streams WebRTC input, output is HLS
