@@ -1,0 +1,1 @@
+# Many outputs in FastoCloud
