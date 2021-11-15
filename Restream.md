@@ -23,7 +23,7 @@ In FastoCloud now we have 4 restream types:
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/restream/restream_other_tab.png)
 
 #### Streaming:
-To start restreaming need to press start, if the stream will be in the streaming state you can see video/audio on your output destination if an error happens please use logs buttons to adjust settings according to your stream source
+To start restreaming need to press start, if the stream will be in the **streaming state** (all other states means that stream not in playing state) you can see video/audio on your output destination if an error happens please use logs buttons to adjust settings according to your stream source
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/restream/restream_start.png)
 
 # Videos:
