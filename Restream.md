@@ -19,7 +19,7 @@ In FastoCloud now we have 4 restream types:
 * Video codec/parsers, you need to select parser according your video codec type
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/restream/restream_video_parsers.png)
 
-*After stream settings are ready need to press save
+* After stream settings are ready need to press save
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/restream/restream_other_tab.png)
 
 #### Streaming:
