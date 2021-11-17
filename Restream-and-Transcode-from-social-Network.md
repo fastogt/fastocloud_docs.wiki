@@ -1,6 +1,6 @@
 # Restream/Transcode from social Network in FastoCloud
 ### Description:
-In FastoCloud content can be restreamed from Youtube, Twitch, Facebook, etc. 
+In FastoCloud content can be restreamed from Youtube, Twitch, Livestream, Dailymotion, etc. 
 
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/restream/restream_types.png)
 
