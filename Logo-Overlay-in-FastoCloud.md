@@ -1,6 +1,6 @@
 # Logo Overlay in FastoCloud
 ### Description:
-Logo overlay in most cases used as a watermark, broadcaster insert logo to prove ownerships of content. Logo overlay can be implemented on the server-side or in its own players. For this type of stream need to create an encoder stream and select an image and position it.
+Logo overlay in most cases used as a watermark, broadcaster insert logo to prove ownerships of content. Logo overlay can be implemented on the server-side or in its own players. For this type of stream need to create an encoder stream and select an image and position it. In FastoCloud can be Logo and RSVG Logo.
 
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/logo_overlay/overlay.png)
 
