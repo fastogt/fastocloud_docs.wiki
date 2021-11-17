@@ -1,8 +1,8 @@
 # FastoCloud what is it?
-* FastoCloud it is a group of media solutions. In our team we have 10+ developers, office in Belarus Minsk. Owner is [FastoGT](https://fastogt.com)
+* FastoCloud is a group of media solutions. In our team, we have 10+ developers, office in Belarus Minsk. Owner is [FastoGT](https://fastogt.com)
 
 # Where using FastoCloud?
-* We have started FastoCloud in 2018 year. Now we have about **30 whitelabels** around the world where our services is using.
+* We have started FastoCloud in the 2018 year. Now we have about **30 white labels** around the world where our services are used.
 ### Fields where we working:
 1. [IPTV](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Transcode/Restream/Players/Load Balancers/EPG/Ad insertion)
 2. [CCTV](https://github.com/fastogt/fastocloud_docs/wiki/CCTV) (NVR/Players/Detection modules)
@@ -11,9 +11,9 @@
 5. [Mixed Media](https://github.com/fastogt/fastocloud_docs/wiki/Mixed-Media) (API, Bindings, Players360, Realtime stream switching, etc)
 
 # FastoCloud is Opensource?
-* We have part of code in public repositories [GitHub](https://github.com/fastogt) [GitLab](https://gitlab.com/fastogt) other code placed in our private repositories (access can be granted according contracts)
+* We have part of code in public repositories [GitHub](https://github.com/fastogt) [GitLab](https://gitlab.com/fastogt) other code placed in our private repositories (access can be granted according to contracts)
 
-# What the FastoCloud Media versions do you have?
+# What FastoCloud Media versions do you have?
 * Currently we have 3 versions of FastoCloud Media Engine
 1. **FastoCloud Community** version ([Binaries](https://fastocloud.com/#/downloads)) license cost 10$ per month/per server
 2. **FastoCloud PRO** version ([Binaries](https://fastocloud.com/#/downloads)) license cost 25$ per month/per server
@@ -26,12 +26,12 @@
 
 **FastoCloud ML**: have all from PRO version + Computer vision streams, CV Notifications, Tracking, Dump images, Stream analyzing, Virtual Background, **Official support**
 
-### Note: All other versions/forks which you can find in the internet we not supported and not recommend to use.
+### Note: All other versions/forks which you can find on the internet we not supported and not recommended to use.
 
 # Where I can find prices?
 * [Prices](https://fastocloud.com/#/pricing)
 
-# Do you have portfolio?
+# Do you have a portfolio?
 Yes, most of our customers want to stay incognito. But here what we can to share:
 * [FastoCloud](https://fastocloud.com)
 * [PubSubMe](https://pubsub.me)
