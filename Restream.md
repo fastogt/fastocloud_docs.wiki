@@ -1,6 +1,6 @@
 # Restream/Remux in FastoCloud
 ### Description:
-Restream is a copy video stream from the source to the new destination, using in IPTV to hide original source.
+Restream is a copy media stream from the source to the new destination, used in IPTV to hide original source.
 In FastoCloud now we have 4 restream types:
 * Live restream origin stream is the live source (http/https/srt/webrtc)
 * Channel on-demand restream same like previous but start restreaming only by request (hls) need to save resources and resellers connections in IPTV
