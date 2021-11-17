@@ -25,6 +25,6 @@ In FastoCloud now we have 4 encode types:
 #### Streaming:
 To start restreaming need to press start, if the stream will be in the **streaming state** (all other states means that stream is not in playing state) you can see video/audio on your output destination if an error happens please use logs buttons to adjust settings according to your stream source
 
-![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/restream/encode_start.png)
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/encode/encode_start.png)
 
 # Videos:
