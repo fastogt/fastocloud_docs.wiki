@@ -14,9 +14,9 @@ In FastoCloud now we have 4 encode types:
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/encode/encode_input.png)
 * Output can be: http/rtmp/srt/webrtc/file some special format urls
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/encode/encode_output.png)
-* Audio codec/parsers, you need to select parser according your audio codec type
+* Audio codec, you need to select codec which you want to have in output destination
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/encode/encode_audio_codecs.png)
-* Video codec/parsers, you need to select parser according your video codec type
+* Video codec, you need to select codev which you want to have in output destination
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/encode/encode_video_codecs.png)
 
 * After stream settings are ready need to press save (stream should appears in Stream/VODS/Changer combobox)
