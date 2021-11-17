@@ -6,6 +6,7 @@
 https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
 
 ## Images:
+![Player 360](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/player_360_el.png)
 ![Player 360](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/player_360.jpg)
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/switcher.png)
 
