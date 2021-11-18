@@ -15,4 +15,4 @@ Need to fill in all this information:
 * Amount of Devices (Connections, for example, LG, iPhone, Bathroom = 3 devices)
 * Servers (Packages) which will be available for the client
 
-After all information was filled press save.
+Whem information was filled press save.
