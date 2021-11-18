@@ -1,4 +1,4 @@
-# Restream/Remux in FastoCloud
+# Add Subscribers in FastoCloud IPTV
 ### Description:
 For IPTV panel need to have the ability to manage subscribers/clients. For managing, subscribers need to open the Subscriber tab in the FastoCloud IPTV panel. Subscribers have devices, 1 device equal 1 connection, every device have a unique id and is attached when the client first one login.
 
@@ -15,4 +15,4 @@ Need to fill in all this information:
 * Amount of Devices (Connections, for example, LG, iPhone, Bathroom = 3 devices)
 * Servers (Packages) which will be available for the client
 
-Whem information was filled press save.
+When information will be filled press save.
