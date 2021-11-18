@@ -16,3 +16,12 @@ Need to fill in all this information:
 * Servers (Packages) which will be available for the client
 
 When information will be filled press save.
+
+### Manage Devices/Get m3u lists unique for the client:
+
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/add_subscribers/devices.png)
+
+Device = 1 connection, every device can be ACTIVE/NOT ACTIVE or Banned
+
+To get m3u playlist:
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/add_subscribers/devices.png)
