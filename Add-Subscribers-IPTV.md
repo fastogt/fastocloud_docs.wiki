@@ -24,4 +24,4 @@ When information will be filled press save.
 Device = 1 connection, every device can be ACTIVE/NOT ACTIVE or Banned
 
 To get m3u playlist:
-![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/add_subscribers/devices.png)
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/add_subscribers/playlist.png)
