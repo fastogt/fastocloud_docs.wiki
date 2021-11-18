@@ -6,13 +6,13 @@ For IPTV panel need to have the ability to manage subscribers/clients. For manag
 
 To add subscribers need to press Add button:
 
-![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/add_subscribers/table.png)
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/add_subscribers/add.png)
 
 Need to fill in all this information:
 * First/Last names
 * Email (Will use for client login)
 * Password (Will use for client login)
 * Amount of Devices (Connections, for example, LG, iPhone, Bathroom = 3 devices)
-* Servers (Packages) which will be available for client
+* Servers (Packages) which will be available for the client
 
 After all information was filled press save.
