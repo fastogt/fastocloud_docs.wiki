@@ -1,11 +1,12 @@
 # FastoCloud in Mixed Media
 
-### Allows you to watch a football matches or something else in different foreshortening
+### Allows you to watch football matches or something else in different foreshortening
 
 ## API:
 https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
 
 ## Images:
+![Stream overlays](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/stream_overlay.jpg)
 ![Player 360](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/player_360_el.png)
 ![Player 360](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/player_360.jpg)
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/switcher.png)
