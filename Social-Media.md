@@ -5,6 +5,7 @@ Program for organizing video conferencing, it allows you to connect several user
 ![Zoom](https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/zoom.jpg)
 ![Audio Mobile](https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/webrtc_p2p/audio_mobile.png)
 ![Video Tablet](https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/webrtc_p2p/video_tablet.jpg)
+![Video Tablet](https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/webrtc_p2p/3x.png)
 
 # Videos:
 * [WebRTC vs SRT](https://fastogt.com/static/projects/webrtc_srt.mp4) WebRTC(HTML page) and SRT stream compare latency
@@ -15,6 +16,6 @@ Program for organizing video conferencing, it allows you to connect several user
 * [WebRTC background 2](https://fastogt.com/static/projects/background_2notes.mp4) WebRTC background 2 notebooks
 
 # Comparison:
-* **Agora** price per minute, we provide **self-hosted (can work without internet in local network)** services it is very hard to compare with Agora by price because we have 2 different business models. Also for our clients we can provide video/audio effects, we can convert WebRTC to any output protocol.
+* **Agora** price per minute, we provide **self-hosted (can work without internet in the local network)** services it is very hard to compare with Agora by price because we have 2 different business models. Also for our clients, we can provide video/audio effects, we can convert WebRTC to any output protocol.
 * **Skype**, **Zoom** Fastocloud PRO version with API more seems like Zoom, also session based P2P calls, for Skype need only players and signaling server
 * **Youtube, Twitch, TikTok** rtmp based + VODs platform, big video hosting's, we can prepare white-label + Players the main question in this type of solution is scalability
