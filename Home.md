@@ -46,6 +46,6 @@ Yes, most of our customers want to stay incognito. But here what we can to share
 * [Facebook](https://www.facebook.com/FastoGT)
 * [GitHub](https://github.com/fastogt)
 * [GitLab](https://gitlab.com/fastogt)
-* [Instagram](https://www.instagram.com/fastogt)
+* [Instagram](https://www.instagram.com/fasto_gt)
 * [Linkedin](https://www.linkedin.com/company/fastogt)
 * [Youtube](https://www.youtube.com/c/FastoGTTeam)
