@@ -18,4 +18,4 @@ Program for organizing video conferencing, it allows you to connect several user
 # Comparison:
 * **Agora** price per minute, we provide **self-hosted (can work without internet in the local network)** services it is very hard to compare with Agora by price because we have 2 different business models. Also for our clients, we can provide video/audio effects, we can convert WebRTC to any output protocol.
 * **Skype**, **Zoom** Fastocloud PRO version with API more seems like Zoom, also session based P2P calls, for Skype need only players and signaling server
-* **Youtube, Twitch, TikTok** rtmp based + VODs platform, big video hosting's, we can prepare white-label + Players the main question in this type of solution is scalability
+* **Youtube, Twitch, TikTok** RTMP based + VODs platform, big video hosting's, we can prepare white-label + Players the main question in this type of solution is scalability
