@@ -10,9 +10,9 @@ Internet Protocol television is the delivery of television content over Internet
 * [Player on Android tablet](https://fastogt.com/static/projects/android_tab.mp4) Standard IPTV layout for Android tablets
 
 # Comparison:
-* **Xtream** (It is only panel and players without your company name or logo for pirates it is best of solution), we provide full white-label with players for Android, iPhone, Apple TV, Roku, LG/Samsung all this players will have unique layout with company logo and brand name, also we provide media services for Restream/Transcode/Timeshifts/Catchups etc, all services self-hosted. Media part with lower prices than (**Wowza**, **Flussonic**) in **3-8 times**
+* **Xtream** (It is only panel and players without your company name or logo for pirates it is best of solution), we provide full white-label with players for Android, iPhone, Apple TV, Roku, LG/Samsung all these players will have a unique layout with company logo and brand name, also we provide media services for Restream/Transcode/Timeshifts/Catchups, etc, all services self-hosted. Media part with lower prices than (**Wowza**, **Flussonic**) in **3-8 times**
 
-* **Netflix** VOD based platform with subscription for end user, we also have customers who provide VODs platform for end user (white-label) Demo by Request 
+* **Netflix** VOD based platform with a subscription for end-user, we also have customers who provide VODs platform for end-user (white-label) Demo by Request 
 
 # Links:
 * [Our players](https://fastogt.com/static/projects/players.pdf)
