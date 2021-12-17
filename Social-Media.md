@@ -14,6 +14,7 @@ Program for organizing video conferencing, it allows you to connect several user
 * [Green background](https://fastogt.com/static/projects/green_background.mp4) Green background RTMP stream
 * [WebRTC background](https://fastogt.com/static/projects/webrtc_back.mp4) WebRTC background after postprocessing
 * [WebRTC background 2](https://fastogt.com/static/projects/background_2notes.mp4) WebRTC background 2 notebooks
+* [Denoise](https://fastogt.com/static/projects/denoise.mp4) Denoise for audio AI
 
 # Comparison:
 * **Agora** price per minute, we provide **self-hosted (can work without internet in the local network)** services it is very hard to compare with Agora by price because we have 2 different business models. Also for our clients, we can provide video/audio effects, we can convert WebRTC to any output protocol.
