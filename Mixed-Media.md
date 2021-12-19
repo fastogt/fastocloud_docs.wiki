@@ -1,6 +1,11 @@
 # FastoCloud in Mixed Media
 
-### Allows you to watch football matches or something else in different foreshortening
+### Description: 
+Mixed media is used in different fields like:
+- Speech recognition
+- Stream overlays
+- Players 360 degree
+- Realtime switching between streams
 
 ## API:
 https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
