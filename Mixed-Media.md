@@ -10,6 +10,10 @@ Mixed media is used in different fields like:
 ## API:
 https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
 
+## Bindings:
+[Python](https://gitlab.com/fastogt/pyfastocloud)
+[Go](https://gitlab.com/fastogt/gofastocloud)
+
 ## Images:
 ![Stream overlays](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/stream_overlay.jpg)
 ![Player 360](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/player_360_el.png)
