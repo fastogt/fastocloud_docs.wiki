@@ -11,7 +11,7 @@ Mixed media is used in different fields like:
 https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
 
 ## Bindings:
-[Python](https://gitlab.com/fastogt/pyfastocloud)
+[Python](https://gitlab.com/fastogt/pyfastocloud)<br />
 [Go](https://gitlab.com/fastogt/gofastocloud)
 
 ## Images:
