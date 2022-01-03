@@ -19,4 +19,6 @@ To start restreaming/transcoding need to press start, if the stream will be in t
 
 # Videos:
 # Other:
+`ffprobe -i udp://127.0.0.1:2003`
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/multicast/ffprove.png)
 How to check multicast on server: https://streambuilder.pro/working-with-udp-multicast-mpeg-ts-streams-on-linux
