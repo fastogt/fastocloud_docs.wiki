@@ -27,3 +27,4 @@ https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.ya
 * [Player 360](https://fastogt.com/static/projects/360_last.mp4) Player 360 WebRTC page, HLS as input
 * [Master/Slave switching](https://fastogt.com/static/projects/master_slave.mp4) Switch between streams, backup stream
 * [WPE](https://fastogt.com/static/projects/wpe.mp4) Showing browser page in player
+* [WPE2](https://fastogt.com/static/projects/dyn_overlay2.mp4) Showing browser page in player srt stream
