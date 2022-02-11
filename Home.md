@@ -27,7 +27,7 @@
 
 **FastoCloud ML**: have all from PRO version + Computer vision streams, CV Notifications, Tracking, Dump images, Stream analyzing, Virtual Background, **Official support**
 
-### Note: All other versions/forks which you can find on the internet we not supported and not recommended to use.
+### Note: All other versions/forks which you can find in the internet we not supported and not recommended to use.
 
 # Where I can find prices?
 * [Prices](https://fastocloud.com/#/pricing)
