@@ -2,6 +2,23 @@
 
 ### Description:
 Computer Vision is a field of artificial intelligence associated with analysis, classification, and recognition of images and videos.
+It trains computers to interpret and understand the visual world. Using digital images from cameras and videos and deep learning models, machines can accurately identify and classify objects and then react to what they "see". 
+
+### Benefits of computer vision:
+* Identification of car numbers, people
+* High Performance, Deep Learning
+* Technology Support
+* Enables intelligent cameras or edge
+* Compatible with various sensors for multi-modal sensing
+* Detect hundreds of object types
+
+### It is also applied in:
+* Stores 
+* Buildings and facilities 
+* Subways
+* Sreets 
+* Airports
+
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/cv/cars.jpg)
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/cv/man_per_sec.jpg)
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/cv/man.png)
