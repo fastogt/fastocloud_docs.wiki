@@ -6,6 +6,7 @@ Program for organizing video conferencing, it allows you to connect several user
 <img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/webrtc_p2p/audio_mobile.png" width="230">
 <img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/webrtc_p2p/video_tablet.jpg" width="300">
 <img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/webrtc_p2p/3x.png" width="300">
+<img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/sm/webrtc_p2p/3x_kit.png" width="600">
 
 # Videos:
 * [WebRTC vs SRT](https://fastogt.com/static/projects/webrtc_srt.mp4) WebRTC(HTML page) and SRT stream compare latency
