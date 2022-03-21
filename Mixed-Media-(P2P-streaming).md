@@ -1,4 +1,4 @@
-# FastoCloud in Mixed Media
+# FastoCloud in Mixed Media (P2P streaming)
 
 ### Description: 
 Mixed media is used in different fields like:
@@ -6,6 +6,8 @@ Mixed media is used in different fields like:
 - Stream overlays
 - Players 360 degree
 - Realtime switching between streams
+- P2P livestream broadcasting
+- P2P VODs content
 
 ## API:
 
