@@ -1,0 +1,7 @@
+# Server requirements
+### Description:
+We can divide server requirements for 2 purposes:
+- Demo
+- Production
+
+For demo you can use low level VPS/Server 1GB RAM, 20 GB HDD and 100 MBPS Network bandwidth
