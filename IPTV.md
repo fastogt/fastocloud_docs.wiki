@@ -16,6 +16,7 @@ Internet Protocol television is the delivery of television content over Internet
 
 # Links:
 * [Our players](https://fastogt.com/static/projects/players.pdf)
+* [Web player](https://web.fastocloud.com)
 * [Android layouts from box](https://fastogt.com/static/projects/android_layouts.pdf)
 
 # Videos:
