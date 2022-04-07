@@ -7,7 +7,7 @@ Internet Protocol television is the delivery of television content over Internet
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/vods_logo.jpg)
 
 # Videos:
-* [Player on Android tablet](https://fastogt.com/static/projects/android_tab.mp4) Standard IPTV layout for Android tablets
+* [Player on Android tablet](https://fastogt.com/static/projects/android_tab.mp4) Standart IPTV layout for Android tablets
 
 # Comparison:
 * **Xtream** (It is only panel and players without your company name or logo for pirates it is best of solution), we provide full white-label with players for Android, iPhone, Apple TV, Roku, LG/Samsung all these players will have a unique layout with company logo and brand name, also we provide media services for Restream/Transcode/Timeshifts/Catchups, etc, all services self-hosted or cloud based. Media part with lower prices than (**Wowza**, **Flussonic**) in **3-8 times**
