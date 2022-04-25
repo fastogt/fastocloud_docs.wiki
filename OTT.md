@@ -4,9 +4,9 @@
 FastoCloud OTT for online video monetization. 
 OTT platforms provides content over a high-speed internet connection. This content is typically video and is watched on any device that has an internet connection.
 
-<img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/ott/british_cat.png" width="600">
-<img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/ott/race_live.jpg" width="600">
-
+<img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/ott/british_cat.png" width="500">
+<img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/ott/race_live.jpg" width="500">
+<img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/ott/race_vods_table.jpg" width="500">
 
 ## FastoCloud OTT includes:
 * OTT apps with in-app purchase
