@@ -5,11 +5,12 @@
 * We have started FastoCloud in 2018 year. Now we have about **50-100 white labels** around the world where our services are used, amount of end users is about **1 million**. **White label** in our understanding it is a new product based on FastoCloud services. FastoCloud media services are provided in binary form according to subscription or lifetime plans or/and contracts.
 
 ### Fields where we working:
-1. [IPTV/OTT](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Middleware/Transcode/Restream/Players/Load Balancers/EPG services/Ad insertion/Overlays)
-2. [CCTV](https://github.com/fastogt/fastocloud_docs/wiki/CCTV) (NVR/Players/Detection modules)
-3. [Social Media/Conferences](https://github.com/fastogt/fastocloud_docs/wiki/Social-Media) (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT, Players)
-4. [Computer Vision](https://github.com/fastogt/fastocloud_docs/wiki/Computer-Vision) (Analytics, Alerts, Players)
-5. [Mixed Media](https://github.com/fastogt/fastocloud_docs/wiki/Mixed-Media-(P2P-streaming)) (API, Bindings, Players360, Realtime stream switching, etc)
+1. [IPTV](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Middleware/Transcode/Restream/Players/Load Balancers/EPG services/Ad insertion/Overlays)
+2. [OTT] (https://github.com/fastogt/fastocloud_docs/wiki/OTT) 
+3. [CCTV](https://github.com/fastogt/fastocloud_docs/wiki/CCTV) (NVR/Players/Detection modules)
+4. [Social Media/Conferences](https://github.com/fastogt/fastocloud_docs/wiki/Social-Media) (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT, Players)
+5. [Computer Vision](https://github.com/fastogt/fastocloud_docs/wiki/Computer-Vision) (Analytics, Alerts, Players)
+6. [Mixed Media](https://github.com/fastogt/fastocloud_docs/wiki/Mixed-Media-(P2P-streaming)) (API, Bindings, Players360, Realtime stream switching, etc)
 
 # FastoCloud is Opensource?
 * We have part of code in public repositories [GitHub](https://github.com/fastogt) [GitLab](https://gitlab.com/fastogt) other code placed in our private repositories (access can be granted according to contracts)
