@@ -6,7 +6,7 @@
 
 ### Fields where we working:
 1. [IPTV](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Middleware/Transcode/Restream/Players/Load Balancers/EPG services/Ad insertion/Overlays)
-2. [OTT](https://github.com/fastogt/fastocloud_docs/wiki/OTT)
+2. [OTT](https://github.com/fastogt/fastocloud_docs/wiki/OTT) (Players, Panel, Protected Content)
 3. [CCTV](https://github.com/fastogt/fastocloud_docs/wiki/CCTV) (NVR/Players/Detection modules)
 4. [Social Media/Conferences](https://github.com/fastogt/fastocloud_docs/wiki/Social-Media) (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT, Players)
 5. [Computer Vision](https://github.com/fastogt/fastocloud_docs/wiki/Computer-Vision) (Analytics, Alerts, Players)
