@@ -1,5 +1,5 @@
 # FastoCloud what is it?
-* FastoCloud is a group of media solutions. In our team, we have 10+ developers, office in Belarus Minsk. Owner is [FastoGT](https://fastogt.com)
+* FastoCloud is a group of media solutions. In our team, we have 15+ developers, office in Belarus Minsk. Owner is [FastoGT](https://fastogt.com)
 
 # Where using FastoCloud?
 * We have started FastoCloud in 2018 year. Now we have about **50-100 white labels** around the world where our services are used, amount of end users is about **1 million**. **White label** in our understanding it is a new product based on FastoCloud services. FastoCloud media services are provided in binary form according to subscription or lifetime plans or/and contracts.
