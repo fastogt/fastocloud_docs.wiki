@@ -1,4 +1,4 @@
 # Static Image broadcasting in FastoCloud
 
-URL like:
+Input URL like:
 file:///home/fastocloud/backend/app/static/images/test.png?https://example.com/stream.aac
