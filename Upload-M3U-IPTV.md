@@ -10,3 +10,4 @@ For fast adding content into the panel can be used upload m3u button:
 
 # Videos:
 https://www.youtube.com/watch?v=C20DT40w-OI
+https://fastogt.com/static/projects/ws_m3u.mp4
