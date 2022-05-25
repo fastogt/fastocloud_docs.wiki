@@ -5,7 +5,7 @@
 * We have started FastoCloud in 2018 year. Now we have about **50-100 white labels** around the world where our services are used, amount of end users is about **1 million**. **White label** in our understanding it is a new product based on FastoCloud services. FastoCloud media services are provided in binary form according to subscription or lifetime plans or/and contracts.
 
 ### Fields where we working:
-1. [IPTV](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Middleware/Transcode/Restream/Players/Load Balancers/EPG services/Ad insertion/Overlays)
+1. [IPTV](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Middleware/Transcode/Restream/Players/Load Balancers/EPG services/Ad insertion/Overlays/Timeshifts)
 2. [OTT](https://github.com/fastogt/fastocloud_docs/wiki/OTT) (Players, Panel, Protected Content)
 3. [CCTV](https://github.com/fastogt/fastocloud_docs/wiki/CCTV) (NVR/Players/Detection modules)
 4. [Social Media/Conferences](https://github.com/fastogt/fastocloud_docs/wiki/Social-Media) (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT, Players)
