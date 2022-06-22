@@ -14,3 +14,5 @@
 * Payment integration (Stripe, Paypal, Quickbooks)
 * Service statistics
 * Restream, Transcode, Logo/Text overlays, Scoreboards etc...
+
+[System requirements](https://github.com/fastogt/fastocloud_docs/wiki/Server-requirements)
