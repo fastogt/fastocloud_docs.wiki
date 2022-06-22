@@ -1,6 +1,7 @@
 # Features:
 * Live streams
 * VOD, tVOD, sVOD with TMDB autofill information
+* Pay per view streams
 * Media files conversion to needed format (mp4, mov, dash, hls)
 * Upload media files
 * Tokens protected content
