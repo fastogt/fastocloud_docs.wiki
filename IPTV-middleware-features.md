@@ -1,0 +1,15 @@
+* Live streams
+* VOD, tVOD, sVOD with TMDB autofill information
+* Media files conversion to needed format (mp4, mov, dash, hls)
+* Upload media files
+* Tokens protected content
+* Series (container of VODs)
+* Providers roles (Reseller, ADMIN, ReadOnly, Support)
+* Subscribers managment
+* EPG services
+* AD insertion
+* Catchups managment
+* Reseller panel
+* Payment integration (Stripe, Paypal, Quickbooks)
+* Service statistics
+* Restream, Transcode, Logo/Text overlays, Scoreboards etc...
