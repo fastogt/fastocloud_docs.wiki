@@ -12,8 +12,11 @@
 * AD insertion
 * Catchups managment
 * Reseller panel
+* Protcted m3u playlist
+* Banned IP 
 * Payment integration (Stripe, Paypal, Quickbooks)
 * Service statistics
 * Restream, Transcode, Logo/Text overlays, Scoreboards etc...
+* User/Device analitics
 
 [System requirements](https://github.com/fastogt/fastocloud_docs/wiki/Server-requirements)
