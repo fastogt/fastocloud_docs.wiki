@@ -1,4 +1,5 @@
 # Features:
+* Branded panel (with logo and name)
 * Live streams
 * VOD, tVOD, sVOD with TMDB autofill information
 * Pay per view streams
