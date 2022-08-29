@@ -7,13 +7,14 @@
 * Pay per view streams
 * Media files conversion to needed format (mp4, mov, dash, hls)
 * Upload media files
-* Tokens protected content
+* Tokens protected content (jwt, basic auth)
 * Series (container of VODs)
 * Providers roles (Reseller, ADMIN, ReadOnly, Support)
 * Subscribers managment
 * EPG services
 * AD insertion
 * Catchups managment, Timeshifts
+* Embedded html player (iframe or page)
 * Reseller panel
 * Protcted m3u playlist
 * Banned IP
