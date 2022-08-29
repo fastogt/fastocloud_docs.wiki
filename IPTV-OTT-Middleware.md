@@ -16,7 +16,8 @@
 * Catchups managment
 * Reseller panel
 * Protcted m3u playlist
-* Banned IP 
+* Banned IP
+* Email verification signup page
 * Payment integration (Stripe, Paypal, Quickbooks)
 * Service statistics
 * Restream, Transcode, Logo/Text overlays, Scoreboards etc...
