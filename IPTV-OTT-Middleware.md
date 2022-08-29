@@ -1,6 +1,6 @@
 # Features:
 * Branded panel (with logo and name)
-* Turn key players (Android mobile/tablet, Android TV, Fire, Apple TV, Roku, iPhone, iPad, LG, Samsung, WebOS, PC)
+* Turn key players (Android mobile/tablet, Android TV, Fire, Apple TV, Roku, iPhone, iPad, LG, Samsung, WebOS, PC) can be changed Logo, layout etc...
 * Live streams
 * Integrated Load Balancers
 * VOD, tVOD, sVOD with TMDB autofill information
