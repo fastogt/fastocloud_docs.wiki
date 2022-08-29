@@ -2,7 +2,7 @@
 * Branded panel (with logo and name)
 * Turn key players (Android mobile/tablet, Android TV, Fire, Apple TV, Roku, iPhone, iPad, LG, Samsung, WebOS, PC) can be changed Logo, layout etc...
 * Live streams
-* Integrated Load Balancers
+* Integrated Load Balancers (Live streams, Vods, Channels on Demand)
 * VOD, tVOD, sVOD with TMDB autofill information
 * Pay per view streams
 * Media files conversion to needed format (mp4, mov, dash, hls)
@@ -13,7 +13,7 @@
 * Subscribers managment
 * EPG services
 * AD insertion
-* Catchups managment
+* Catchups managment, Timeshifts
 * Reseller panel
 * Protcted m3u playlist
 * Banned IP
