@@ -1,5 +1,6 @@
 # Features:
 * Branded panel (with logo and name)
+* Turn key players (Android mobile/tablet, Android TV, Fire, Apple TV, Roku, iPhone, iPad, LG, Samsung, WebOS, PC)
 * Live streams
 * VOD, tVOD, sVOD with TMDB autofill information
 * Pay per view streams
