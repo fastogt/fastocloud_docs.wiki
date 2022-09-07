@@ -8,7 +8,7 @@
 * Media files conversion to needed format (mp4, mov, dash, hls)
 * Upload media files
 * Tokens protected content (jwt, basic auth)
-* Series (container of VODs)
+* Serials (Seasons, container of VODs)
 * Providers roles (Reseller, ADMIN, ReadOnly, Support)
 * Subscribers managment
 * EPG services
@@ -23,5 +23,6 @@
 * Service statistics
 * Restream, Transcode, Logo/Text overlays, Scoreboards etc...
 * User/Device analitics
+* Login by email/password or activation code
 
 [System requirements](https://github.com/fastogt/fastocloud_docs/wiki/Server-requirements)
