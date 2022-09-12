@@ -28,13 +28,20 @@
 * Embedded html player (iframe or page)
 
 ## Media service:
-* Live streams
+* Live streams (srt, rtsp, rtmp, hls, webrtc, etc...)
 * Media files conversion to needed format (mp4, mov, dash, hls)
 * Upload media files
 * Tokens protected content (jwt, basic auth)
 * AD insertion
-* Catchups managment, Timeshifts
+* Catchups, Timeshifts, Archives
 * Restream, Transcode, Logo/Text overlays, Scoreboards etc...
+
+***Cloud inputs/outputs:***
+> * Azure
+> * AWS S3 Buckets
+> * Google Storage
+> * KVS
+  
 
 
 [System requirements](https://github.com/fastogt/fastocloud_docs/wiki/Server-requirements)
