@@ -33,6 +33,7 @@
 * AD insertion
 * Catchups, Timeshifts, Archives
 * Restream, Transcode, Logo/Text overlays, Scoreboards etc...
+* Social Restream/Transcode (Youtube, Twitch, Facebook etc...)
 
 ***Cloud inputs/outputs:***
 > * Azure
