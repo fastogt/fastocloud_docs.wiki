@@ -1,19 +1,22 @@
 # Features:
+
 ## Middleware:
+### UI:
 * Branded panel (with logo and name)
 * Providers roles (Reseller, ADMIN, ReadOnly, Support)
 * Reseller panel
 * Signup form
 * Service statistics
 * User/Device analitics
-### Features:
+* Subscribers managment
+### Content:
 * Integrated Load Balancers (Live streams, Vods, Channels on Demand)
 * VOD, tVOD, sVOD with TMDB autofill information
 * Serials (Seasons, container of VODs)
-* Subscribers managment
 * EPG services
+### Protection:
 * Banned IP
-* Protcted m3u playlist
+* Protected m3u playlist
 * Login by email/password or activation code
 * Email verification signup page
 ### Payment:
