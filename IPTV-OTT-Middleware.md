@@ -1,6 +1,4 @@
-# Features:
-
-## Middleware:
+# Middleware:
 ### UI:
 * Branded panel (with logo and name)
 * Providers roles (Reseller, ADMIN, ReadOnly, Support)
