@@ -11,7 +11,7 @@ Mixed media is used in different fields like:
 
 ## API:
 
-API for FastoCloud media engine (Community, PRO, ML/Computer vision versions) and our big Opensource service provide you with an API which in turn will allow you to integrate your decisions quickly. 
+API for FastoCloud media engine (Community, PRO, ML/Computer vision versions) and our service provide you with an API which in turn will allow you to integrate your decisions quickly. 
 
 https://fastogt.stoplight.io/docs/fastocloud-api/reference/fastocloud_streams.yaml
 
