@@ -41,7 +41,7 @@ Yes, most of our customers want to stay incognito. But here what we can to share
 * [EzStream](https://app.ezstreamapp.com)
 * [FastoTV](https://fastotv.com)
 * [FastoCams](https://fastocams.com)
-* [CrocOTT](https://ott.fastotv.com)
+* [CrocOTT](https://crocott.com)
 * [YoloDump](https://yolodump.com)
 * [TripTok](https://play.google.com/store/apps/details?id=me.travelly)
 
