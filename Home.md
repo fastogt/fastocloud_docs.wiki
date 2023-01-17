@@ -31,7 +31,7 @@
 ### Note: All other versions/forks which you can find in the internet we not supported and not recommended to use.
 
 # Where I can find prices?
-* [Prices](https://fastocloud.com/#/pricing)
+* [Prices](https://fastocloud.com/pricing.html)
 
 # Do you have a portfolio?
 Yes, most of our customers want to stay incognito. But here what we can to share:
