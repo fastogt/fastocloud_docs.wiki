@@ -17,7 +17,7 @@
 
 # What FastoCloud Media versions do you have?
 * Currently we have 3 versions of FastoCloud Media Engine
-1. **FastoCloud Community** version ([Binaries](https://fastocloud.com/downloads.html)) license cost 5$ per month/per server if you need our help, free if you like to dance with setup, server requirements, bandwidth, codecs etc
+1. **FastoCloud Community** version ([Binaries](https://fastocloud.com/downloads.html)) license cost 5$ per month/per server
 2. **FastoCloud PRO** version ([Binaries](https://fastocloud.com/downloads.html)) license cost 30$ per month/per server
 3. **FastoCloud ML** (Machine Learning) version ([Binaries](https://fastocloud.com/downloads.html)) license cost 100$ per month/per server
 
