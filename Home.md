@@ -38,11 +38,9 @@ Yes, most of our customers want to stay incognito. But here what we can to share
 * [FastoCloud](https://fastocloud.com)
 * [PubSubMe](https://pubsub.me)
 * [Tok2Tik](https://play.google.com/store/apps/details?id=com.tok2tik)
-* [EzStream](https://app.ezstreamapp.com)
 * [FastoTV](https://fastotv.com)
-* [FastoCams](https://fastocams.com)
 * [CrocOTT](https://crocott.com)
-* [YoloDump](https://yolodump.com)
+* [MinTV](http://mintv.city)
 * [TripTok](https://play.google.com/store/apps/details?id=me.travelly)
 
 # Do you have social accounts?
