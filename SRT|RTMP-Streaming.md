@@ -1,12 +1,15 @@
-# SRT Streaming in FastoCloud
+# SRT/RTMP Streaming in FastoCloud
 ### Description:
 Live stream broadcasting it is a streaming from the publisher to the rtmp/srt media service, used in livestreams to publish content.
 Can be **Realtime** and **With delay**:
 
 In FastoCloud you can simple restream from OBS to media node:
 
-#### OBS Settings:
+#### OBS Settings[SRT]:
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/broadcasting/srt/obs_srt.png)
+
+#### OBS Settings[RTMP]:
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/broadcasting/srt/obs_rtmp.png)
 
 #### FastoCloud Settings:
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/broadcasting/srt/srt_fastocloud.png)
