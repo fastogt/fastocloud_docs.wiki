@@ -1,4 +1,4 @@
-# SRT/RTMP Streaming in FastoCloud
+# SRT/RTMP/RTSP Streaming in FastoCloud
 ### Description:
 Live stream broadcasting it is a streaming from the publisher to the rtmp/srt media service, used in livestreams to publish content.
 Can be **Realtime** and **With delay**:
