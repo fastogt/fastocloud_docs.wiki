@@ -13,4 +13,4 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 * Server requirements for 10K: 16GB ram, Intel(R) Xeon(R) CPU E5-2620, 1000 Mbps
 * Server requirements for 100K: 32GB ram, AMD EPYC 7351P 16-Core, 10000 Mbps
 
-P.S Demo phase can be setuped only on clean machine, for production need to do a lot of DevOPS stuff which not included in Demo. **Production enviroment can be setuped after signed contract or some internal agreemets.**
+#### Demo phase can be setuped only on clean machine, for production need to do a lot of DevOPS stuff which not included in Demo. **Production enviroment can be setuped after signed contract or some internal agreemets.**
