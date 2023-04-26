@@ -15,6 +15,6 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 
 ### OS:
 * Ubuntu 20 lts or 22 lts
-* Debian 10 and higher
+* Debian 11 and higher
 
 #### Note: Demo phase can be setuped only on clean machine, for production need to do a lot of DevOPS stuff which not included in Demo. Production enviroment can be setuped after signed contract or some internal agreemets.
