@@ -67,4 +67,4 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 * [Linkedin](https://by.linkedin.com/company/fastocloud)
 * [GitHub](https://github.com/fastogt)
 * [GitLab](https://gitlab.com/fastogt)
-* [Youtube](https://www.youtube.com/c/FastoGTTeam)
+* [Youtube](https://www.youtube.com/@FastoCloud/featured)
