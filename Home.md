@@ -64,9 +64,7 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 # **Join our social media**
 * [Discord](https://discord.gg/cnUXsws)
-* [Linkedin](https://www.linkedin.com/company/fastogt)
+* [Linkedin](https://by.linkedin.com/company/fastocloud)
 * [GitHub](https://github.com/fastogt)
 * [GitLab](https://gitlab.com/fastogt)
-* [Instagram](https://www.instagram.com/fasto_gt)
-* [Linkedin](https://www.linkedin.com/company/fastogt)
 * [Youtube](https://www.youtube.com/c/FastoGTTeam)
