@@ -40,9 +40,17 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 > * See the analytics
 > * Stop streams or block users
 
+* Mobile players (Android, iOs, Tablet, iPad)
 
+![Android, iOs, Tablet, iPad](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/howto/media/mobile_player_ios_android.png)
 
+* TV Players (Android TV, TvOs, Roku, FireTV, Samsung Smart TV, LG)
 
+![TV Players](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/howto/media/android_tv.png)
+
+* Media Server
+
+![Media Server](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/howto/media/media_server.png)
 
 
 
