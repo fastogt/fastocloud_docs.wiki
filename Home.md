@@ -15,6 +15,7 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 * Mobile and TV players
 * Media Servers (Community, Pro, Pro ML)
 
+
 # **Fields we work in:**
 
 1. IPTV (Middleware/Transcode/Restream/Players/Load Balancers/EPG services/Ad insertion/Overlays/Timeshifts)
@@ -23,6 +24,13 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 4. Social Media/Conferences (Video post processing, Broadcasting WEBRTC/RTMP/SRT, Players)
 5. Computer Vision (Analytics, Alerts, Players)
 6. Mixed Media (P2P, API, Bindings, Players360, Realtime stream switching, etc)
+
+
+# **FastoCloud solutions:**
+* Management System for providers and subscribers (Middleware)
+https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/howto/media/middleware.png
+
+
 
 
 
