@@ -1,3 +1,34 @@
+# **Home**
+
+Hello, nice to meet you here. Glad to introduce you to the FastoCloud. FastoCloud is a video streaming server software used by different companies worldwide to broadcast TV programs, stream live events, distance education, offer video surveillance and many more. Our carrier-grade solutions help business clients receive, store, transcode, and deliver video.
+
+Visit our website to learn more [fastocloud.com](https://fastocloud.com/)
+
+ 
+# **How it works**
+
+We have started FastoCloud in 2018. Now we collaborate with several hundred white labels around the world where our services are used, the amount of end users is about 1 million. White label in our understanding it is a new product based on FastoCloud services. FastoCloud media services are provided in binary form according to subscription or lifetime plans or/and contracts.
+
+### **FastoCloud includes:**
+
+* Management System for providers and subscribers
+* Mobile and TV players
+* Media Servers (Community, Pro, Pro ML)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FastoCloud what is it?
 * FastoCloud is a group of media solutions. In our team, we have 15+ developers, office in Poland, Warsaw. Owner is [FastoGT](https://fastogt.com)
 
