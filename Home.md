@@ -18,12 +18,12 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 # **Fields we work in:**
 
-1. IPTV (Middleware/Transcode/Restream/Players/Load Balancers/EPG services/Ad insertion/Overlays/Timeshifts)
-2. OTT (Players, Panel, Protected Content)
-3. CCTV (NVR/Players/Recording/Detection modules)
-4. Social Media/Conferences (Video post processing, Broadcasting WEBRTC/RTMP/SRT, Players)
-5. Computer Vision (Analytics, Alerts, Players)
-6. Mixed Media (P2P, API, Bindings, Players360, Realtime stream switching, etc)
+1. [IPTV](https://github.com/fastogt/fastocloud_docs/wiki/IPTV) (Middleware/Transcode/Restream/Players/Load Balancers/EPG services/Ad insertion/Overlays/Timeshifts)
+2. [OTT](https://github.com/fastogt/fastocloud_docs/wiki/OTT) (Players, Panel, Protected Content)
+3. [CCTV](https://github.com/fastogt/fastocloud_docs/wiki/CCTV) (NVR/Players/Recording/Detection modules)
+4. [Social Media/Conferences](https://github.com/fastogt/fastocloud_docs/wiki/Social-Media) (Video postprocessing, Broadcasting WEBRTC/RTMP/SRT, Players)
+5. [Computer Vision](https://github.com/fastogt/fastocloud_docs/wiki/Computer-Vision) (Analytics, Alerts, Players)
+6. [Mixed Media](https://github.com/fastogt/fastocloud_docs/wiki/Mixed-Media-(P2P-streaming)) (P2P, API, Bindings, Players360, Realtime stream switching, etc)
 
 
 # **FastoCloud solutions:**
