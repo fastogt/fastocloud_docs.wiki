@@ -1,4 +1,3 @@
-# **Home**
 
 Hello, nice to meet you here. Glad to introduce you to the FastoCloud. FastoCloud is a video streaming server software used by different companies worldwide to broadcast TV programs, stream live events, distance education, offer video surveillance and many more. Our carrier-grade solutions help business clients receive, store, transcode, and deliver video.
 
