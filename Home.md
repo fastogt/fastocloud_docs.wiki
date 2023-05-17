@@ -31,6 +31,14 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 ![Middleware](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/howto/media/middleware.png)
 
+### **Middleware features:**
+
+> White labeled solution (with your logo and name)
+> Totally customizable
+> Create subscribers
+> Upload content
+> See the analytics
+> Stop streams or block users
 
 
 
