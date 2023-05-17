@@ -28,7 +28,7 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 # **FastoCloud solutions:**
 * Management System for providers and subscribers (Middleware)
-https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/howto/media/middleware.png
+[Middleware](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/howto/media/middleware.png)
 
 
 
