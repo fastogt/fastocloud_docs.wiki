@@ -1,1 +1,0 @@
-Add Providers/Resellers in FastoCloud
