@@ -2,7 +2,7 @@
 
 ## Description: 
 [CrocOTT/FastoCloud OTT](https://crocott.com/) for online video monetization. 
-OTT platforms provides content over a high-speed internet connection. This content is typically video and is watched on any device that has an internet connection. We have our own opensource implementation of OTT: https://gitlab.com/fastogt/fastocloud_ott/docs
+OTT platforms provides content over a high-speed internet connection. This content is typically video and is watched on any device that has an internet connection. We have our own implementation of OTT: https://gitlab.com/fastogt/fastocloud_ott/docs
 
 <img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/ott/british_cat.png" width="500">
 <img src="https://github.com/fastogt/fastocloud_docs/blob/main/images/ott/race_live.jpg" width="500">
