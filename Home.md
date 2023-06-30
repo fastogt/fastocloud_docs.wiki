@@ -77,6 +77,28 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 </details>
 
+<details>
+<summary>
+<b> Web UI Management </b>
+</summary>
+
+A convenient web application FastoCloud Media Server would provide users with seamless content uploading and management capabilities. It has a user-friendly interface that simplifies the process of uploading media files. Users are able to easily edit, update, and delete their uploaded content. 
+
+**Features:**
+* User Authentication 
+* Access Control
+* Analytics
+* Live Video Broadcasting Configuration
+* User Management 
+* Customization and Branding
+* Realtime notifications
+* Video/audio effects
+* Overlays 
+* Managing your video content
+
+![Web UI Management](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/web_ui_management.png)
+
+</details>
 
 
 
