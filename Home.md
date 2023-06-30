@@ -58,7 +58,7 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 <details>
 <summary>
-<b> **About FastoCloud Media Server** </b>
+<b> About FastoCloud Media Server </b>
 </summary>
 
 
@@ -68,7 +68,14 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 </details>
 
+<details>
+<summary>
+<b> How it works </b>
+</summary>
 
+![How it works](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/how_does_it_work.png)
+
+</details>
 
 
 
