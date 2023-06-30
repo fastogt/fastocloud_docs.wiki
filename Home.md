@@ -81,13 +81,6 @@ FastoCloud Media Server is a multi-purpose software solution for launching a hig
 
 
 # **Portfolio:**
-
-- [How it works](https://gitlab.com/fastogt/fastocloud_ott/docs/-/wikis/Home#how-it-works)
-- [CrocOTT includes](https://gitlab.com/fastogt/fastocloud_ott/docs/-/wikis/Home#crocott-includes)
-- [Why do you need it?](https://gitlab.com/fastogt/fastocloud_ott/docs/-/wikis/Home#why-do-you-need-it)
-- [Examples](https://gitlab.com/fastogt/fastocloud_ott/docs/-/wikis/Home#examples)
-</details>
-
 * [FastoCloud](https://fastocloud.com)
 * [Tok2Tik](https://play.google.com/store/apps/details?id=com.tok2tik)
 * [FastoTV](https://fastotv.com)
