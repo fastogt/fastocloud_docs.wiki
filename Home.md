@@ -126,13 +126,59 @@ A convenient web application FastoCloud Media Server would provide users with se
 * DRM
 
 **Pro ML**
-* "+" Pro features
+* + Pro features
 * AI event notifications
 * Nvidia Deepstream, Maxine support
 * Custom neural models
 * Tensorflow models for realtime detection
 
 </details>
+
+<details>
+<summary>
+<b> Use cases </b>
+</summary>
+
+<details>
+<summary>
+<b> Content delivery networks (Fastocloud CDNs) </b>
+</summary>
+
+- Fastocloud has internal or external Content delivery networks (CDNs) nodes. By employing this server, effective and scalable distribution of video content to an audience spread across different geographical locations becomes possible. This approach guarantees seamless playback and addresses problems related to delays.
+
+![CND](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/cdn.png)
+
+</details>
+
+
+<details>
+<summary>
+<b> Webinars and online conferences:  </b>
+</summary>
+
+- Fastocloud Media Server can be used to host webinars and online conferences, providing a reliable and high-quality video streaming solution. This enables organizations to deliver presentations, conduct virtual meetings, and facilitate interactive discussions with participants from different locations.
+
+![Webinars](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/webinars_and_online_conferences.png)
+
+</details>
+
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
