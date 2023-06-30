@@ -141,10 +141,10 @@ A convenient web application FastoCloud Media Server would provide users with se
 
 <details>
 <summary>
-<b> Content delivery networks (Fastocloud CDNs) </b>
+<b> Content delivery networks (FastoCloud CDNs) </b>
 </summary>
 
-- Fastocloud has internal or external Content delivery networks (CDNs) nodes. By employing this server, effective and scalable distribution of video content to an audience spread across different geographical locations becomes possible. This approach guarantees seamless playback and addresses problems related to delays.
+- FastoCloud has internal or external Content delivery networks (CDNs) nodes. By employing this server, effective and scalable distribution of video content to an audience spread across different geographical locations becomes possible. This approach guarantees seamless playback and addresses problems related to delays.
 
 ![CND](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/cdn.png)
 
@@ -153,12 +153,57 @@ A convenient web application FastoCloud Media Server would provide users with se
 
 <details>
 <summary>
-<b> Webinars and online conferences:  </b>
+<b> Webinars and online conferences </b>
 </summary>
 
-- Fastocloud Media Server can be used to host webinars and online conferences, providing a reliable and high-quality video streaming solution. This enables organizations to deliver presentations, conduct virtual meetings, and facilitate interactive discussions with participants from different locations.
+- FastoCloud Media Server can be used to host webinars and online conferences, providing a reliable and high-quality video streaming solution. This enables organizations to deliver presentations, conduct virtual meetings, and facilitate interactive discussions with participants from different locations.
 
 ![Webinars](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/webinars_and_online_conferences.png)
+
+</details>
+
+
+<details>
+<summary>
+<b> Video analytics and monitoring </b>
+</summary>
+
+- FastoCloud Media Server can integrate with video analytics tools to provide advanced monitoring and analysis of video content. This can include features like facial recognition, object tracking, or behavior analysis, which can be applied in various domains such as retail, transportation, or surveillance.
+
+![Video analytics and monitoring](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/video_analytics_and_monitoring.png)
+
+</details>
+
+<details>
+<summary>
+<b> Video-on-demand (VOD) platforms </b>
+</summary>
+
+- FastoCloud Media Server can power video-on-demand platforms, enabling businesses to deliver a vast library of video content to their users.
+
+![VOD](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/vod.png)
+
+</details>
+
+<details>
+<summary>
+<b> Social media integration </b>
+</summary>
+
+- FastoCloud Media Server can seamlessly integrate with social media platforms, allowing users to stream video content.
+
+![Social media integration](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/social_media_integration.png)
+
+</details>
+
+<details>
+<summary>
+<b> Live event streaming </b>
+</summary>
+
+- FastoCloud Media Server can support the streaming of live events such as concerts, festivals, or conferences.
+
+![Live event streaming](https://gitlab.com/fastogt/fastocloud_ott/docs/-/raw/main/images/media/live_event_streaming.png)
 
 </details>
 
