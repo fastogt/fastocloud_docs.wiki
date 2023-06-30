@@ -56,20 +56,12 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 # **FastoCloud Media Server:**
 
-FastoCloud Media Server is a multi-purpose software solution for launching a high load video streaming service of any scale. FastoCloud Media Server delivers video to millions of viewers, helping customers to monetize and control media content in an easy way. It provides a reliable and scalable infrastructure for streaming video.
-
-
 <details>
 <summary>
-<b> # **FastoCloud Media Server:** </b>
+<b> ** About FastoCloud Media Server:** </b>
 </summary>
 
-<details>
-<summary>
-- <b> FastoCloud Media Server</b>
-</summary>
-
-- [How to create a new package](https://gitlab.com/fastogt/fastocloud_ott/docs/-/wikis/home#1-how-to-create-a-new-package)
+- FastoCloud Media Server is a multi-purpose software solution for launching a high load video streaming service of any scale. FastoCloud Media Server delivers video to millions of viewers, helping customers to monetize and control media content in an easy way. It provides a reliable and scalable infrastructure for streaming video.
 
 </details>
 
