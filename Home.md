@@ -61,7 +61,7 @@ FastoCloud Media Server is a multi-purpose software solution for launching a hig
 
 <details>
 <summary>
-<b> [#**FastoCloud Media Server**] </b>
+<b> # **FastoCloud Media Server:** </b>
 </summary>
 
 <details>
