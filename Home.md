@@ -100,7 +100,39 @@ A convenient web application FastoCloud Media Server would provide users with se
 
 </details>
 
+<details>
+<summary>
+<b> FastoCloud Media Server Solutions: </b>
+</summary>
 
+**Community**
+* Restreaming media source
+* Transcode/encode
+* Catchup
+* Logo, image, text overlay
+* Delivery up to 4K Resolution
+* Multicasting
+
+**Pro**
+* + Community features
+* WebRTC streams
+* Internal CDN/Load balance modules 
+* Probe streams
+* Scanning local folders
+* Realtime changing
+* Social links
+* Satellite&Terrestrial
+* Capture inputs
+* DRM
+
+**Pro ML **
+* + Pro features
+* AI event notifications
+* Nvidia Deepstream, Maxine support
+* Custom neural models
+* Tensorflow models for realtime detection
+
+</details>
 
 
 
