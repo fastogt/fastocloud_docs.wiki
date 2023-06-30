@@ -255,8 +255,6 @@ A convenient web application FastoCloud Media Server would provide users with se
 
 </details>
 
-</details>
-
 <details>
 <summary>
 <b> Sport translators </b>
