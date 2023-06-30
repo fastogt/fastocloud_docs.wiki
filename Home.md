@@ -126,7 +126,7 @@ A convenient web application FastoCloud Media Server would provide users with se
 * DRM
 
 **Pro ML**
-*  + Pro features
+* "+" Pro features
 * AI event notifications
 * Nvidia Deepstream, Maxine support
 * Custom neural models
