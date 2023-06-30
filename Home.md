@@ -58,7 +58,7 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 <details>
 <summary>
-<b> ## About FastoCloud Media Server </b>
+<b> **About FastoCloud Media Server** </b>
 </summary>
 
 
