@@ -260,7 +260,8 @@ A convenient web application FastoCloud Media Server would provide users with se
 <b> Sport translators </b>
 </summary>
 
-- FastoCloud Media Server offers a reliable and scalable infrastructure for video streaming, allowing them to deliver live sports events to viewers.
+
+ - FastoCloud Media Server offers a reliable and scalable infrastructure for video streaming, allowing them to deliver live sports events to viewers.
 
 </details>
 
