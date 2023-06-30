@@ -114,7 +114,7 @@ A convenient web application FastoCloud Media Server would provide users with se
 * Multicasting
 
 **Pro**
-* + Community features
+*  + Community features
 * WebRTC streams
 * Internal CDN/Load balance modules 
 * Probe streams
@@ -125,8 +125,8 @@ A convenient web application FastoCloud Media Server would provide users with se
 * Capture inputs
 * DRM
 
-**Pro ML **
-* + Pro features
+**Pro ML**
+*  + Pro features
 * AI event notifications
 * Nvidia Deepstream, Maxine support
 * Custom neural models
