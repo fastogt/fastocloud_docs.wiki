@@ -226,6 +226,8 @@ A convenient web application FastoCloud Media Server would provide users with se
 
 - FastoCloud empowers content creators to showcase their talent, share their knowledge, and engage with their audience through live video broadcasts.
 
+</details>
+
 <details>
 <summary>
 <b> E-learning Platforms </b>
