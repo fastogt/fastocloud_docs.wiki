@@ -219,34 +219,27 @@ A convenient web application FastoCloud Media Server would provide users with se
 <b> For whom </b>
 </summary>
 
-<details>
-<summary>
-<b> Content Creators </b>
-</summary>
+* ### **Content Creators**
 
-- FastoCloud empowers content creators to showcase their talent, share their knowledge, and engage with their audience through live video broadcasts.
+FastoCloud empowers content creators to showcase their talent, share their knowledge, and engage with their audience through live video broadcasts.
 
-</details>
 
-<details>
-<summary>
-<b> E-learning Platforms </b>
-</summary>
+* ### **E-learning Platforms** 
 
-- FastoCloud serves educational institutions by providing a versatile platform for delivering live lectures, interactive webinars.
+FastoCloud serves educational institutions by providing a versatile platform for delivering live lectures, interactive webinars.
 
-</details>
 
-### *** Event Organizers** 
+* ### **Event Organizers** 
 
 Whether you are hosting conferences, concerts, sports events, or any other live event, FastoCloud Media Server provides the necessary infrastructure to live stream and share your event with a global audience.
+
 
 * ### **Media Companies**
 
 FastoCloud Media Server caters to media companies and broadcasters who need to deliver live video broadcasts to their audience.
 
 
-* ### **Sport translators **
+* ### **Sport translators**
 
 FastoCloud Media Server offers a reliable and scalable infrastructure for video streaming, allowing them to deliver live sports events to viewers.
 
