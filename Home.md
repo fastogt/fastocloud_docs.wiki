@@ -237,33 +237,19 @@ A convenient web application FastoCloud Media Server would provide users with se
 
 </details>
 
-<details>
-<summary>
-<b> Event Organizers </b>
-</summary>
+### *** Event Organizers** 
 
-- Whether you are hosting conferences, concerts, sports events, or any other live event, FastoCloud Media Server provides the necessary infrastructure to live stream and share your event with a global audience.
+Whether you are hosting conferences, concerts, sports events, or any other live event, FastoCloud Media Server provides the necessary infrastructure to live stream and share your event with a global audience.
 
-</details>
+* ### **Media Companies**
 
-<details>
-<summary>
-<b> Media Companies </b>
-</summary>
-
-- FastoCloud Media Server caters to media companies and broadcasters who need to deliver live video broadcasts to their audience.
-
-</details>
-
-<details>
-<summary>
-<b> Sport translators </b>
-</summary>
+FastoCloud Media Server caters to media companies and broadcasters who need to deliver live video broadcasts to their audience.
 
 
- - FastoCloud Media Server offers a reliable and scalable infrastructure for video streaming, allowing them to deliver live sports events to viewers.
+* ### **Sport translators **
 
-</details>
+FastoCloud Media Server offers a reliable and scalable infrastructure for video streaming, allowing them to deliver live sports events to viewers.
+
 
 </details>
 
