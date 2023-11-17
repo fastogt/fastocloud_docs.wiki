@@ -6,7 +6,7 @@ Visit our website to learn more [fastocloud.com](https://fastocloud.com/)
  
 # **How it works**
 
-We have started FastoCloud in 2018. Now we collaborate with several hundred white labels around the world where our services are used, the amount of end users is about 1 million. White label in our understanding it is a new product based on FastoCloud services. FastoCloud media services are provided in binary form according to subscription or lifetime plans or/and contracts.
+We have started FastoCloud in 2018. Now we collaborate with several hundred white labels around the world where our services are used, the amount of end users is about 100 millions. White label in our understanding it is a new product based on FastoCloud services. FastoCloud media services are provided in binary form according to subscription or lifetime plans or/and contracts.
 
 ### **FastoCloud includes:**
 
