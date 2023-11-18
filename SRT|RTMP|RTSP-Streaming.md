@@ -5,8 +5,8 @@ Can be **Realtime** and **With delay**:
 
 In FastoCloud you can simple restream from OBS to media node:
 
-**SRT caller mode: srt://:10000**
-**SRT listener mode: srt://host.com:10000**
+* SRT caller mode: srt://:10000
+* SRT listener mode: srt://host.com:10000
 
 #### OBS Settings[SRT]:
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/broadcasting/srt/obs_srt.png)
