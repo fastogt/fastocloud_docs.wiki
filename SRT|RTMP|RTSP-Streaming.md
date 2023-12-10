@@ -16,6 +16,7 @@ In FastoCloud you can simple restream from OBS to media node:
 
 #### FastoCloud Settings:
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/broadcasting/srt/srt_fastocloud.png)
+![](https://github.com/fastogt/fastocloud_docs/blob/main/images/broadcasting/srt/srt_fastocloud_enc.png)
 
 * After stream settings are ready need to press save (stream should appears in Stream/VODS/Changer combobox)
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/encode/encode_other_tab.png)
