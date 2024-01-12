@@ -29,3 +29,10 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 * Debian 11 and higher
 
 #### Note: Demo phase can be setuped only on clean machine, for production need to do a lot of DevOPS stuff which not included in Demo. Production enviroment can be setuped after signed contract or some internal agreemets.
+
+### CrocOTT:
+1) CrocOTT backend
+2) CrocOTT frontend
+3) (Optional) FastoCloud PRO
+4) (Optional) Domain
+5) (Optional) EPG
