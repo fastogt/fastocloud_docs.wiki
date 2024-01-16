@@ -29,6 +29,9 @@ To start to encode/transcode need to press start, if the stream will be in the *
 
 
 
+
+
+
 # Upload m3u playlist for live streams
 
 ![Upload m3u playlist](https://github.com/fastogt/fastocloud_docs/blob/main/images/media/upload_m3u_playlist/upload_m3u_1.png?raw=true)
