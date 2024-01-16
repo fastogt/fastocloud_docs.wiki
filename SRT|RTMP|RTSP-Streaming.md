@@ -26,8 +26,6 @@ To start to encode/transcode need to press start, if the stream will be in the *
 
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/encode/encode_start.png)
 
-# Videos:
-
 
 
 
