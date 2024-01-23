@@ -1,4 +1,6 @@
-# Upload m3u playlist for live streams
+# How to Upload m3u playlist for live streams
+
+[Here you can watch a video tutorial](https://www.youtube.com/watch?v=Arkb-jgEUPs)
 
 ![Upload m3u playlist](https://github.com/fastogt/fastocloud_docs/blob/main/images/media/upload_m3u_playlist/upload_m3u_1.png?raw=true)
 
