@@ -28,7 +28,9 @@ To start to encode/transcode need to press start, if the stream will be in the *
 
 
 
-# RTMP/WHIP/SRT push
+# How to use RTMP/WHIP/SRT push
+
+[Here you can watch a video tutorial](https://www.youtube.com/watch?v=b6kC5XdKacM)
 
 ![Upload m3u playlist](https://github.com/fastogt/fastocloud_docs/blob/main/images/media/rtmp/rtmp_1.png?raw=true)
 
