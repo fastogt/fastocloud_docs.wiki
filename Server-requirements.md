@@ -37,4 +37,4 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 4) (Optional) Domain
 5) (Optional) EPG
 
-#### CrocOTT limitation for playlist 150000 entries, we recommend using our content package system.
+#### PythonOTT player limitation for playlist 150000 entries, we recommend using our content package system.
