@@ -44,4 +44,4 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 5) (Optional) EPG
 
 #### PythonOTT player limitation for playlist 100K entries, we recommend using our content package system.
-#### VenomOTT, RaptorOTT, PythonOTT ready for huge (more than 100K entries) amount of content.
+#### VenomOTT, RaptorOTT, PythonOTT ready for huge (more than 100K entries) amount of content, TurtleOTT and CrocOTT not recommended for this.
