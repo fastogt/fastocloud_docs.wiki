@@ -42,6 +42,7 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 3) (Optional) FastoCloud PRO
 4) (Optional) Domain
 5) (Optional) EPG
+6) (Optional) GZip compression
 
 #### PythonOTT player limitation for playlist 100K entries, we recommend using our content package system.
 #### VenomOTT, RaptorOTT, PythonOTT ready for huge (more than 100K entries) amount of content, TurtleOTT and CrocOTT not recommended for this.
