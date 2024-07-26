@@ -57,7 +57,7 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 **1000 credits = 1000 * 0.1 = 100$**
 
-- $0.1 per not paid connection per month
+- $0.1 per connection per month
 
 ![calculation](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/link.png?raw=true)
 
