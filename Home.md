@@ -279,7 +279,7 @@ FastoCloud Media Server offers a reliable and scalable infrastructure for video 
 
 # **Join our social media**
 * [Discord](https://discord.gg/cnUXsws)
-* [Linkedin](https://by.linkedin.com/company/fastocloud)
+* [Linkedin](https://linkedin.com/company/fastocloud)
 * [GitHub](https://github.com/fastogt)
 * [GitLab](https://gitlab.com/fastogt)
 * [Youtube](https://www.youtube.com/@FastoCloud/featured)
