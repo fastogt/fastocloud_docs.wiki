@@ -12,7 +12,7 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 * Management System for providers and subscribers
 * Mobile and TV players
-* Media Servers (Community, Pro, Pro ML)
+* Media Servers (COMMUNITY, PRO, PRO ML)
 
 
 # **Fields we work in:**
