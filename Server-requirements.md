@@ -10,12 +10,12 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 
 ### Hardware Middleware:
 * Server requirements for 1K allocated connections in panel: **2GB ram, 20 GB HDD, Intel(R) Xeon(R) CPU E5-2620, 100 Mbps**
-* Server requirements for 10K allocated connections in panel: **8GB ram, 30 GB HDD, Intel(R) Xeon(R) CPU E5-2620, 100 Mbps**
-* Server requirements for 100K allocated connections in panel: **16GB ram, 40 GB HDD, Intel(R) Xeon(R) E5-2699 v4 / Intel(R) Xeon(R) Gold 6152 / AMD EPYC 7282, 100 Mbps**
+* Server requirements for 10K allocated connections in panel: **8GB ram, 30 GB HDD, Intel(R) Xeon(R) CPU E5-2620, 1000 Mbps**
+* Server requirements for 100K allocated connections in panel: **16GB ram, 40 GB HDD, Intel(R) Xeon(R) E5-2699 v4 / Intel(R) Xeon(R) Gold 6152 / AMD EPYC 7282, 10000 Mbps**
 
 **Tests:**
 - In average 5K allocated connections = 1K active connections
-- In average 1k active connections it is max 100 online connections
+- In average 1k active connections in IPTV it is max 100 online connections
 - In average enough 2 Mbps per 1K active connections generate 648 GB/mo.
 
 ### Hardware Media + Nvidia/Intel GPU card:
