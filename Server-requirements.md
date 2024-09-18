@@ -12,7 +12,9 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 * Server requirements for 1K allocated connections in panel: **2GB ram, 20 GB HDD, Intel(R) Xeon(R) CPU E5-2620, 100 Mbps**
 * Server requirements for 10K allocated connections in panel: **16GB ram, 30 GB HDD, Intel(R) Xeon(R) CPU E5-2620, 1000 Mbps**
 * Server requirements for 100K allocated connections in panel: **32GB ram, 40 GB HDD, Intel(R) Xeon(R) E5-2699 v4 / Intel(R) Xeon(R) Gold 6152 / AMD EPYC 7282, 10000 Mbps**
-#### In average enough 2 Mbps per 1000 connections per day or 21 GB per day.
+
+**Tests:**
+- In average enough 2 Mbps per 1000 active connections per day or 21 GB per day.
 
 ### Hardware Media + Nvidia/Intel GPU card:
 * Server requirements for 20 concurrent connections: **8GB ram, Intel(R) Xeon(R) CPU E5-2620 / Intel(R) Core(TM) i5-10600K, 100 Mbps**
