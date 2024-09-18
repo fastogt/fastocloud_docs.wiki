@@ -15,7 +15,7 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 
 **Tests:**
 - In average 10K allocated connections = 2K active connections
-- In average enough 2 Mbps per 1K active connections per day or 21 GB per day.
+- In average enough 2 Mbps per 1K active connections generate 648 GB/mo.
 
 ### Hardware Media + Nvidia/Intel GPU card:
 * Server requirements for 20 concurrent connections: **8GB ram, Intel(R) Xeon(R) CPU E5-2620 / Intel(R) Core(TM) i5-10600K, 100 Mbps**
