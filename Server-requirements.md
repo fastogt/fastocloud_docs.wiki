@@ -15,7 +15,7 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 
 **Tests:**
 - In average 5K allocated connections = 1K active connections
-- In average 1k active connections in IPTV it is max 100 online connections
+- In average 1k active connections in IPTV it is max 50 online connections
 - In average enough 2 Mbps per 1K active connections generate 648 GB/mo.
 
 ### Hardware Media + Nvidia/Intel GPU card:
