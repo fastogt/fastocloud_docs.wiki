@@ -10,10 +10,11 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 
 ### Hardware Middleware:
 * Server requirements for 1K allocated connections in panel: **2GB ram, 20 GB HDD, Intel(R) Xeon(R) CPU E5-2620, 100 Mbps**
-* Server requirements for 10K allocated connections in panel: **16GB ram, 30 GB HDD, Intel(R) Xeon(R) CPU E5-2620, 1000 Mbps**
-* Server requirements for 100K allocated connections in panel: **32GB ram, 40 GB HDD, Intel(R) Xeon(R) E5-2699 v4 / Intel(R) Xeon(R) Gold 6152 / AMD EPYC 7282, 10000 Mbps**
+* Server requirements for 10K allocated connections in panel: **16GB ram, 30 GB HDD, Intel(R) Xeon(R) CPU E5-2620, 100 Mbps**
+* Server requirements for 100K allocated connections in panel: **32GB ram, 40 GB HDD, Intel(R) Xeon(R) E5-2699 v4 / Intel(R) Xeon(R) Gold 6152 / AMD EPYC 7282, 1000 Mbps**
 
 **Tests:**
+- In average 10K allocated connections = 2K active connections
 - In average enough 2 Mbps per 1000 active connections per day or 21 GB per day.
 
 ### Hardware Media + Nvidia/Intel GPU card:
@@ -50,3 +51,5 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 
 #### PythonOTT player limitation for playlist 100K entries, we recommend using our content package system.
 #### VenomOTT, RaptorOTT, PythonOTT ready for huge (more than 100K entries) amount of content, TurtleOTT and CrocOTT not recommended for this.
+
+* allocated connections = free + paid devices in Analytics tab
