@@ -272,9 +272,9 @@ FastoCloud Media Server offers a reliable and scalable infrastructure for video 
 # **Portfolio:**
 * [FastoCloud](https://fastocloud.com)
 * [Tok2Tik](https://play.google.com/store/apps/details?id=com.tok2tik)
-* [FastoTV](https://fastotv.com)
+* [FastoWebRTC](https://fastowebrtc.com)
+* [FastoWatch](https://fastowatch.com)
 * [CrocOTT](https://crocott.com)
-* [MinTV](http://mintv.city)
 * [TripTok](https://play.google.com/store/apps/details?id=me.travelly)
 
 # **Join our social media**
