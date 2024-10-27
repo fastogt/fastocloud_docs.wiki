@@ -8,12 +8,13 @@ Visit our website to learn more [fastocloud.com](https://fastocloud.com/)
 
 We have started FastoCloud in 2018. Now we collaborate with several hundred white labels around the world where our services are used, the amount of end users is about 10 millions. White label in our understanding it is a new product based on FastoCloud services. FastoCloud media services are provided in binary form according to subscription or lifetime plans or/and contracts.
 
-### **FastoCloud includes:**
+### **FastoCloud as software company includes:**
 
-* Management System for providers and subscribers
+* Management System for providers and subscribers (IPTV/OTT Middleware)
 * Mobile and TV players
 * Media Servers (COMMUNITY, PRO, PRO ML)
-
+* CDN, Lablances Servers (COMMUNITY, PRO, PRO ML)
+* Overlays software
 
 # **Fields we work in:**
 
