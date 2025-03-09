@@ -36,8 +36,8 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 * Server requirements for 10K concurrent connections: **128GB ram, AMD EPYC 7642 48-Core, 250000 Mbps**
 
 ### OS:
-* Ubuntu 20 and higher
-* Debian 11 and higher
+* Ubuntu 22 and higher
+* Debian 12 and higher
 
 #### Note: Demo phase can be setuped only on clean machine, for production need to do a lot of DevOPS stuff which not included in Demo. Production environment can be setuped after signed contract or some internal agreements.
 
