@@ -1,7 +1,7 @@
 # FastoCloud in IPTV
 
 ### Description: 
-[CrocOTT](https://crocott.com/) it is solution for IPTV/OTT projects. [Details](https://github.com/fastogt/fastocloud_docs/wiki/IPTV-OTT-Middleware)
+[CrocOTT](https://crocott.com/) it is solution for IPTV projects. [Details](https://github.com/fastogt/fastocloud_docs/wiki/IPTV-OTT-Middleware)
 
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/android_tv.png)
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/vods_logo.jpg)
