@@ -1,4 +1,4 @@
-# FastoCloud in IPTV/OTT
+# FastoCloud in IPTV
 
 ### Description: 
 [CrocOTT](https://crocott.com/) it is solution for IPTV/OTT projects. [Details](https://github.com/fastogt/fastocloud_docs/wiki/IPTV-OTT-Middleware)
