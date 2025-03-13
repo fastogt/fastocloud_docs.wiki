@@ -15,10 +15,7 @@
 * **Netflix** VOD based platform with a subscription for end-user, we also have customers who provide VODs platform for end-user (white-label) Demo by Request 
 
 # Links:
-* [Our players](https://docs.fastocloud.com/players.pdf)
-* [Web player](https://web.fastocloud.com)
-* [Web player 2](https://player.fastotv.com) login: test@crocott.com , password: 1111 
-* [Android layouts from box](https://docs.fastocloud.com/android_layouts.pdf)
+* [Our players](https://gitlab.com/fastogt/fastocloud_ott/docs/-/wikis/home#demo-players)
 
 # Videos:
 * [Mobiles versions workflow](https://docs.fastocloud.com/3x_iptv.mp4)
