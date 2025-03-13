@@ -1,7 +1,7 @@
 # FastoCloud in IPTV/OTT
 
 ### Description: 
-[CrocOTT](https://crocott.com/) Internet Protocol television is the delivery of television content over Internet Protocol. [Details middleware](https://github.com/fastogt/fastocloud_docs/wiki/IPTV-OTT-Middleware)
+[CrocOTT](https://crocott.com/) it is solution for IPTV/OTT projects. [Details](https://github.com/fastogt/fastocloud_docs/wiki/IPTV-OTT-Middleware)
 
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/android_tv.png)
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/vods_logo.jpg)
