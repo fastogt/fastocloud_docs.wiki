@@ -7,4 +7,4 @@ Closed-circuit television (CCTV), also known as video surveillance, is the use o
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/cv/man.png)
 
 # Videos:
-* [RTSP in shop](https://fastogt.com/static/projects/shop.mp4) Detect/Tracking persons in real-time, send notifications: Nvidia Jetson/T4 (DeepStream SDK 5.0)
+* [RTSP in shop](https://docs.fastocloud.com/shop.mp4) Detect/Tracking persons in real-time, send notifications: Nvidia Jetson/T4 (DeepStream SDK 5.0)
