@@ -30,9 +30,9 @@ Also, for the closer alliance, we have bindings whereby you can integrate into y
 ![Translation](https://github.com/fastogt/fastocloud_docs/blob/main/images/mixed/trans.png)
 
 ## Videos:
-* [Switching between streams WebRTC](https://fastogt.com/static/projects/switcher_raw.mp4) Switching between streams WebRTC input, output is HLS
-* [Player 360](https://fastogt.com/static/projects/changer_prerecorded_videos.mp4) Player 360 WebRTC real-time players switching
-* [Player 360](https://fastogt.com/static/projects/360_last.mp4) Player 360 WebRTC page, HLS as input
-* [Master/Slave switching](https://fastogt.com/static/projects/master_slave.mp4) Switch between streams, backup stream
-* [WPE](https://fastogt.com/static/projects/wpe.mp4) Showing browser page in player
-* [WPE2](https://fastogt.com/static/projects/dyn_overlay2.mp4) Showing browser page in player srt stream (dynamic overlay)
+* [Switching between streams WebRTC](https://docs.fastocloud.com/switcher_raw.mp4) Switching between streams WebRTC input, output is HLS
+* [Player 360](https://docs.fastocloud.com/changer_prerecorded_videos.mp4) Player 360 WebRTC real-time players switching
+* [Player 360](https://docs.fastocloud.com/360_last.mp4) Player 360 WebRTC page, HLS as input
+* [Master/Slave switching](https://docs.fastocloud.com/master_slave.mp4) Switch between streams, backup stream
+* [WPE](https://docs.fastocloud.com/wpe.mp4) Showing browser page in player
+* [WPE2](https://docs.fastocloud.com/dyn_overlay2.mp4) Showing browser page in player srt stream (dynamic overlay)
