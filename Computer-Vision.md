@@ -24,8 +24,8 @@ It trains computers to interpret and understand the visual world. Using digital 
 ![](https://github.com/fastogt/fastocloud_docs/blob/main/images/cv/man.png)
 
 # Videos:
-* [RTSP in shop](https://fastogt.com/static/projects/shop.mp4) Detect/Tracking persons in real-time, send notifications: Nvidia Jetson/T4 (DeepStream SDK 5.0)
-* [YOLO Dump](https://fastogt.com/static/projects/narezka.mp4) Save images from any video: Nvidia Jetson/T4 (DeepStream SDK 5.0)
-* [Face ID](https://fastogt.com/static/projects/face_detection_flutter.mp4) Face detection on mobiles
-* [Face recognition](https://fastogt.com/static/projects/bill_mark.mp4) Face recognition on server side
-* [Car plate detection](https://fastogt.com/static/projects/car_plate.mp4) Car plate detection
+* [RTSP in shop](https://docs.fastocloud.com.shop.mp4) Detect/Tracking persons in real-time, send notifications: Nvidia Jetson/T4 (DeepStream SDK 5.0)
+* [YOLO Dump](https://docs.fastocloud.com/narezka.mp4) Save images from any video: Nvidia Jetson/T4 (DeepStream SDK 5.0)
+* [Face ID](https://docs.fastocloud.com/face_detection_flutter.mp4) Face detection on mobiles
+* [Face recognition](https://docs.fastocloud.com/bill_mark.mp4) Face recognition on server side
+* [Car plate detection](https://docs.fastocloud.com/car_plate.mp4) Car plate detection
