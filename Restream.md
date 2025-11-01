@@ -2,7 +2,7 @@
 ### Description:
 Restream is a copy media stream from the source to the new destination, used in IPTV to hide original source.
 In FastoCloud now we have 4 restream types:
-* Live restream origin stream is the live source (http/https/srt/webrtc)
+* Live restream origin stream is the live source (http/https/srt/rtsp/webrtc)
 * Channel on-demand restream same like previous but start restreaming only by request (hls) need to save resources and resellers connections in IPTV
 * Changer restream it is master/backup streams the idea to change sources in realtime (Better to have same resolution/codecs/framerate)
 * VOD restream used to convert mp4/mov/mkv vice versa or to hls(some players can play only hls streams)
