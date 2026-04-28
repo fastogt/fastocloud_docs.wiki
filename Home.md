@@ -124,7 +124,7 @@ A convenient web application FastoCloud Media Server would provide users with se
 
 **Pro**
 * +Community features
-* WebRTC streams
+* WebRTC streams (WHIP/WHEP)
 * Internal CDN/Load balance modules 
 * Probe streams
 * Scanning local folders
@@ -133,6 +133,9 @@ A convenient web application FastoCloud Media Server would provide users with se
 * Satellite&Terrestrial
 * Capture inputs
 * DRM
+* Intel Arc / iGen11+ hardware acceleration (H.264, H.265, AV1)
+* AV1 livestreaming over HLS-CMAF
+* Per-stream environment variables (e.g. routing streams to different GPUs)
 
 **Pro ML**
 * +Pro features
