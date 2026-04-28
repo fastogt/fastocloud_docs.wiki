@@ -56,9 +56,9 @@ We have started FastoCloud in 2018. Now we collaborate with several hundred whit
 
 # **CrocOTT credits calculation**
 
-**1000 credits = 1000 * 0.05 = 50$**
+**1000 credits = 1000 * 0.20 = 200$**
 
-- $0.05 per device per month
+- $0.20 per subscriber per month
 
 ![calculation](https://github.com/fastogt/fastocloud_docs/blob/main/images/iptv/link.png?raw=true)
 
