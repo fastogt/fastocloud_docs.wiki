@@ -1,8 +1,10 @@
-# FastoCloud in Computer Vision
+# FastoCloud in Computer Vision (and CCTV / video surveillance)
 
 ### Description:
 Computer Vision is a field of artificial intelligence associated with analysis, classification, and recognition of images and videos.
-It trains computers to interpret and understand the visual world. Using digital images from cameras and videos and deep learning models, machines can accurately identify and classify objects and then react to what they "see". 
+It trains computers to interpret and understand the visual world. Using digital images from cameras and videos and deep learning models, machines can accurately identify and classify objects and then react to what they "see".
+
+The same FastoCloud PRO ML pipeline that handles CV analytics also covers **CCTV / video surveillance** workloads — ingest from RTSP IP cameras or NVR feeds, real-time person/object/face/license-plate detection, event notifications, and recording. CCTV is essentially Computer Vision applied to a fixed surveillance camera fleet.
 
 ### Benefits of computer vision:
 * Identification of car numbers, people

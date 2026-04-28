@@ -49,7 +49,7 @@ For maximum encoder density on a single host, multiple Intel Arc cards in separa
 * Server requirements for 10K concurrent connections: **128GB ram, AMD EPYC 7642 48-Core, 250000 Mbps**
 
 ### OS:
-* Ubuntu 22.04 / 24.04 LTS (24.04 verified end-to-end on a clean docker container)
+* Ubuntu 22.04 / 24.04 LTS (24.04 verified end-to-end)
 * Debian 12 and higher
 
 The build environment installer (`fastocloud_env`) installs all needed dependencies including a recent Rust toolchain via rustup (required for `gst-plugins-rs` which provides whip/whep, NDI, CMAF muxer, and HLS-CMAF sink).
