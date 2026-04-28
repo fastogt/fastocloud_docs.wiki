@@ -23,6 +23,19 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 * Server requirements for 200 concurrent connections: **16GB ram, Intel(R) Xeon(R) E-2236 / AMD Ryzen 9 5900X, 1000 Mbps**
 * Server requirements for 1k concurrent connections: **32GB ram, Intel(R) Xeon(R) E5-2699 v4 / Intel(R) Xeon(R) Gold 6152 / AMD EPYC 7282, 10000 Mbps**
 
+#### Recommended GPU for transcoding:
+| GPU class | H.264 | H.265 | AV1 enc | Notes |
+|---|---|---|---|---|
+| **Intel Arc A380** (or higher: A580/A750/A770) | ✅ | ✅ | ✅ | Cheapest path to hardware AV1 encode (~$120). Use `LIBVA_DRIVER_NAME=iHD`. |
+| **Intel iGen11+ iGPU** (Tiger Lake / Alder Lake / Raptor Lake) | ✅ | ✅ | ❌ | Built into Intel Core CPUs, no discrete card needed. Use `LIBVA_DRIVER_NAME=iHD`. |
+| **Intel HD Graphics** (older: Skylake, Kaby Lake) | ✅ | ✅ | ❌ | Use `LIBVA_DRIVER_NAME=i965`. |
+| **NVIDIA RTX 30-series** (Ampere) | ✅ | ✅ | ❌ | NVENC, no AV1 encode. |
+| **NVIDIA RTX 40-series** (Ada Lovelace) | ✅ | ✅ | ✅ | NVENC with AV1. |
+| **NVIDIA Tegra (Jetson)** | ✅ | ✅ | ❌ | nvv4l2 path. |
+| **CPU only** | ✅ | ⚠️ slow | ⚠️ very slow | x264/x265 software. Fine for 1-2 streams, not dense transcoding. |
+
+For maximum encoder density on a single host, multiple Intel Arc cards in separate PCIe slots; route streams to specific GPUs via the per-stream `DRI_PRIME` env variable.
+
 ### Hardware LB:
 * Server requirements for 100K concurrent connections: **16GB ram, Intel(R) Xeon(R) CPU E5-2620, 1000 Mbps**
 * Server requirements for 500K concurrent connections: **32GB ram, Intel(R) Xeon(R) CPU E5-2620, 10000 Mbps**
@@ -36,8 +49,10 @@ For **Production** minimal should be 2GB RAM, Intel CPU i7 or Xeon, and bandwidt
 * Server requirements for 10K concurrent connections: **128GB ram, AMD EPYC 7642 48-Core, 250000 Mbps**
 
 ### OS:
-* Ubuntu 22 and higher
+* Ubuntu 22.04 / 24.04 LTS (24.04 verified end-to-end on a clean docker container)
 * Debian 12 and higher
+
+The build environment installer (`fastocloud_env`) installs all needed dependencies including a recent Rust toolchain via rustup (required for `gst-plugins-rs` which provides whip/whep, NDI, CMAF muxer, and HLS-CMAF sink).
 
 #### Note: Demo phase can be setuped only on clean machine, for production need to do a lot of DevOPS stuff which not included in Demo. Production environment can be setuped after signed contract or some internal agreements.
 
