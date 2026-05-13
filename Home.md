@@ -273,6 +273,9 @@ FastoCloud Media Server offers a reliable and scalable infrastructure for video 
 
 
 
+# **Developer API**
+* [Media node API reference](https://docs.fastocloud.com) (OpenAPI 3.1 spec rendered with Redoc)
+
 # **Portfolio:**
 * [FastoCloud](https://fastocloud.com)
 * [FastoWebRTC](https://fastowebrtc.com)
